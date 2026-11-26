@@ -761,6 +761,12 @@ const MOVES_2027={
   'polity:sjdchh57t4':'Parliamentary System',  // image-only MCQ, answer (c)
   'polity:3lzgop4mvq':'Emergency',             // conditions for National Emergency
   'polity:f0sh48uw0l':'Amendment',             // types of majority statements
+  'polity:28t28s864kf':'Parliament',           // zero hour and question hour
+  'polity:2371iu2e85c':'Parliament',           // when an ordinary bill lapses on dissolution
+  'polity:13lnna4psk0':'Parliament',           // joint sitting
+  'polity:1iuelywplk9':'Parliament',           // Consolidated / Contingency / Public Account funds
+  'polity:1ubuhc83d2i':'Parliament',           // ways Lok Sabha expresses lack of confidence
+  'polity:vp73f3sxms':'Amendment',             // types of majority with constitutional examples
 };
 function cardKey(c){ let t=plain(c.front).replace(/\s+/g,' ').trim().toLowerCase().slice(0,300); if(!t){ const m=(c.front||'').match(/src="([^"]+)"/); t='img:'+(m?m[1].split('/').pop():''); } let h1=0xdeadbeef,h2=0x41c6ce57;
   for(let i=0;i<t.length;i++){const ch=t.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
