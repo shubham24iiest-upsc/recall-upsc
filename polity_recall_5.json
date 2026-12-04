@@ -1,0 +1,127 @@
+{
+ "pack": "polity-recall-5",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>Which provisions of the 73rd Amendment are <strong>compulsory</strong> for States, and which are <strong>voluntary</strong>?</p>",
+   "back": "<table><tr><td><strong>Compulsory</strong></td><td><strong>Voluntary (State’s choice)</strong></td></tr><tr><td>Gram Sabha in every village</td><td>Representation of MPs and MLAs in Panchayats</td></tr><tr><td>Three tiers (States with population under 20 lakh may skip the intermediate tier)</td><td>Reservation for backward classes</td></tr><tr><td>Direct election of members at all levels; indirect election of chairpersons of intermediate and district Panchayats</td><td>Devolving powers and functions (11th Schedule subjects)</td></tr><tr><td>Reservation for SCs/STs and at least <strong>one-third for women</strong> (members and chairpersons); minimum age 21</td><td>Giving Panchayats powers to levy taxes, duties and fees</td></tr><tr><td>5-year term; fresh election within 6 months of dissolution</td><td>Mode of electing the village Panchayat chairperson</td></tr><tr><td>State Election Commission and State Finance Commission (every 5 years)</td><td>–</td></tr></table>",
+   "tags": [
+    "Panchayat"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-2"
+  },
+  {
+   "front": "<p>Who appoints the <strong>State Election Commissioner</strong> and the <strong>State Finance Commission</strong>? How is the State Election Commissioner removed?</p>",
+   "back": "<ul><li><strong>State Election Commissioner</strong> (Art. 243K): appointed by the <strong>Governor</strong>; removed only in the manner and on the grounds of a <strong>High Court judge</strong>; service conditions cannot be varied to his disadvantage. Conducts Panchayat and municipal elections (Art. 243ZA).</li><li><strong>State Finance Commission</strong> (Art. 243I): constituted by the <strong>Governor every 5 years</strong>; reviews Panchayat finances and recommends sharing of State taxes and grants. The Governor lays its report and action taken before the State Legislature. The same SFC also covers municipalities (Art. 243Y).</li><li><strong>Courts</strong>: delimitation and allotment of seats cannot be questioned in court; an election can be challenged only by an <strong>election petition</strong> (Arts. 243O, 243ZG).</li></ul>",
+   "tags": [
+    "Panchayat"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-3"
+  },
+  {
+   "front": "<p>What did the <strong>16th Finance Commission (2026–31)</strong> recommend for local bodies? Mention the rural–urban split, the grant structure and the entry conditions.</p>",
+   "back": "<ul><li><strong>Split</strong>: basic and performance grants shared <strong>60:40</strong> between rural and urban bodies.</li><li><strong>Structure</strong>: <strong>80% basic grants</strong> (half untied, half tied to sanitation, solid waste and water) and <strong>20% performance grants</strong>.</li><li><strong>Entry conditions</strong>: local bodies constituted as the Constitution requires; public disclosure of accounts; timely constitution of State Finance Commissions every 5 years.</li><li><strong>Urbanisation Premium</strong>: ₹10,000 crore to encourage merging peri-urban villages into urban local bodies.</li></ul>",
+   "tags": [
+    "Panchayat"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-6"
+  },
+  {
+   "front": "<p>Differentiate between the <strong>Representation of the People Act, 1950</strong> and the <strong>RPA, 1951</strong>.</p>",
+   "back": "<table><tr><td><strong>RPA, 1950</strong></td><td><strong>RPA, 1951</strong></td></tr><tr><td>Allocation of seats in Parliament and State Legislatures</td><td>Actual <strong>conduct</strong> of elections</td></tr><tr><td>Delimitation of constituencies</td><td>Qualifications and <strong>disqualifications</strong> of members</td></tr><tr><td>Preparation of <strong>electoral rolls</strong>; qualifications of voters</td><td>Corrupt practices and electoral offences</td></tr><tr><td>Officers like Chief Electoral Officers and EROs</td><td><strong>Election disputes</strong> and petitions; registration of parties (Sec. 29A)</td></tr></table>",
+   "tags": [
+    "Election"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-9"
+  },
+  {
+   "front": "<p>What changes did these bring? (1) 61st Amendment, 1988 (2) PUCL case, 2013 (3) Election Laws (Amendment) Act, 2021 (4) ADR case, 2024</p>",
+   "back": "<ol><li>Voting age lowered from <strong>21 to 18</strong>.</li><li><strong>NOTA</strong> introduced on EVMs.</li><li>Voluntary <strong>Aadhaar–voter ID linking</strong>; <strong>four qualifying dates</strong> a year for new voters (1 Jan, 1 Apr, 1 Jul, 1 Oct); ‘wife’ replaced by ‘spouse’.</li><li><strong>Electoral Bonds</strong> scheme struck down (15 Feb 2024) for violating voters’ right to information.</li></ol><p>Also: VVPAT slips are matched with <strong>5 EVMs per Assembly segment</strong> (Supreme Court, 2019).</p>",
+   "tags": [
+    "Election"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-11"
+  },
+  {
+   "front": "<p>On what grounds can the President remove the <strong>Chairman or a member of the UPSC</strong> (Art. 317)? When must he refer the case to the Supreme Court?</p>",
+   "back": "<ul><li><strong>Directly, without reference</strong>: adjudged <strong>insolvent</strong>; takes up <strong>paid employment</strong> outside his duties; unfit due to infirmity of mind or body.</li><li><strong>For misbehaviour</strong>: the President must refer it to the <strong>Supreme Court</strong>; its advice is <strong>binding</strong>. Misbehaviour includes being interested in a government contract or sharing its profits.</li><li><strong>Suspension</strong>: the President can suspend during the inquiry.</li><li><strong>State PSC</strong>: the <strong>Governor appoints and can suspend</strong>, but only the <strong>President can remove</strong>.</li></ul>",
+   "tags": [
+    "Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-16"
+  },
+  {
+   "front": "<p>What did the <strong>16th Finance Commission (2026–31)</strong> recommend on vertical and horizontal devolution?</p>",
+   "back": "<p><strong>Vertical</strong>: States’ share kept at <strong>41%</strong> of the divisible pool (same as the 15th FC); accepted in Budget 2026–27. Chair: Arvind Panagariya; report tabled 1 Feb 2026.</p><table><tr><td><strong>Criterion</strong></td><td><strong>15th FC</strong></td><td><strong>16th FC</strong></td></tr><tr><td>Income distance</td><td>45%</td><td>42.5%</td></tr><tr><td>Population (2011)</td><td>15%</td><td>17.5%</td></tr><tr><td>Demographic performance</td><td>12.5%</td><td>10%</td></tr><tr><td>Area</td><td>15%</td><td>10%</td></tr><tr><td>Forest & ecology</td><td>10%</td><td>10%</td></tr><tr><td>Tax & fiscal effort</td><td>2.5%</td><td>–</td></tr><tr><td><strong>Contribution to GDP</strong> (new)</td><td>–</td><td><strong>10%</strong></td></tr></table><p>It also recommended <strong>no revenue deficit, sector-specific or State-specific grants</strong>.</p>",
+   "tags": [
+    "Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-20"
+  },
+  {
+   "front": "<p>How did the <strong>National Commission for Backward Classes</strong> become a constitutional body? What did the 105th Amendment change?</p>",
+   "back": "<ul><li><strong>1993</strong>: set up as a <strong>statutory</strong> body (NCBC Act, 1993), following the Indra Sawhney judgment.</li><li><strong>102nd Amendment (2018)</strong>: made it <strong>constitutional</strong> under <strong>Art. 338B</strong> (and added Art. 342A on identifying SEBCs).</li><li><strong>105th Amendment (2021)</strong>: restored the States’ power to prepare their <strong>own lists of SEBCs</strong> (after the Maratha reservation judgment, 2021).</li><li><strong>Composition</strong>: Chairperson, Vice-Chairperson and 3 members, appointed by the President.</li></ul>",
+   "tags": [
+    "Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-22"
+  },
+  {
+   "front": "<p>Answer the following about the <strong>Lokpal</strong>: composition, selection committee, and jurisdiction over the Prime Minister.</p>",
+   "back": "<ul><li><strong>Law</strong>: Lokpal and Lokayuktas Act, 2013; the first Lokpal was appointed in 2019.</li><li><strong>Composition</strong>: Chairperson + up to <strong>8 members</strong>; <strong>50% judicial</strong>, and at least 50% from SCs, STs, OBCs, minorities and women.</li><li><strong>Selection committee</strong>: <strong>PM, Speaker, LoP</strong>, CJI (or a judge he nominates) and an eminent jurist nominated by the others; appointed by the President.</li><li><strong>PM</strong>: covered, <strong>except</strong> on international relations, external and internal security, public order, atomic energy and space. An inquiry against the PM needs a <strong>two-thirds full bench</strong> and is held in camera.</li><li><strong>Lokayuktas</strong>: States had to set them up within a year; Maharashtra had the first, in 1971.</li></ul>",
+   "tags": [
+    "Non Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-29"
+  },
+  {
+   "front": "<p>Answer the following about the <strong>Competition Commission of India</strong>: law, composition, appeals, and the main changes of the 2023 amendment.</p>",
+   "back": "<ul><li><strong>Law</strong>: Competition Act, <strong>2002</strong> (replaced the MRTP Act, 1969); CCI set up in 2003.</li><li><strong>Composition</strong>: Chairperson + 2 to 6 members, appointed by the Centre.</li><li><strong>Appeals</strong>: to the <strong>NCLAT</strong> (since 2017), then the Supreme Court.</li><li><strong>2023 amendment</strong>: <strong>deal value threshold</strong> – deals above <strong>₹2,000 crore</strong> need CCI approval; review time cut from 210 to 150 days; settlement and commitment mechanisms.</li></ul>",
+   "tags": [
+    "Non Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-34"
+  },
+  {
+   "front": "<p>Under the <strong>Fifth Schedule</strong>, who declares Scheduled Areas? What is a Tribes Advisory Council and where must it be set up?</p>",
+   "back": "<ul><li><strong>Declaration</strong>: the <strong>President</strong> declares, alters or rescinds Scheduled Areas, after consulting the Governor.</li><li><strong>Tribes Advisory Council</strong>: up to <strong>20 members</strong>, about <strong>three-fourths</strong> of them ST members of the State Assembly; advises on ST welfare.</li><li><strong>Where</strong>: compulsory in every State with Scheduled Areas; also in a State with STs but no Scheduled Areas, if the President directs.</li><li><strong>Report</strong>: the Governor reports annually to the President on administration of Scheduled Areas; the Centre can give directions to the State.</li></ul>",
+   "tags": [
+    "Schedule Areas"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-40"
+  },
+  {
+   "front": "<p>What is the language of the Supreme Court, High Courts and laws (Art. 348)? Can a High Court use Hindi or a regional language?</p>",
+   "back": "<ul><li><strong>Art. 348(1)</strong>: until Parliament provides otherwise, <strong>English</strong> for all proceedings in the Supreme Court and High Courts, and for the authoritative texts of Bills, Acts, Ordinances and rules.</li><li><strong>Art. 348(2)</strong>: the Governor, with the <strong>President’s consent</strong>, can authorise Hindi or the State’s official language in High Court proceedings – but not for judgments, decrees and orders.</li><li><strong>Official Languages Act, Sec. 7</strong>: allows judgments in Hindi or the State’s language too, with the President’s consent, if an <strong>English translation</strong> accompanies them.</li><li>The <strong>Supreme Court</strong> works only in English.</li></ul>",
+   "tags": [
+    "Official Language"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "notes3-47"
+  }
+ ]
+}
