@@ -1,0 +1,27 @@
+{
+ "pack": "polity-recall-9",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>Which of these terms are <strong>used but not defined</strong> in the Constitution, and which are <strong>defined</strong>? Office of profit · Minority · Martial law · Anglo-Indian · Money Bill · ‘State’ (in Part III)</p>",
+   "back": "<table><tr><td><strong>Term</strong></td><td><strong>Status</strong></td><td><strong>Note</strong></td></tr><tr><td>Office of profit</td><td><strong>Not defined</strong></td><td>Used in Arts. 58, 66, 102, 191; meaning built by courts and by Parliament's exemption laws</td></tr><tr><td>Minority</td><td><strong>Not defined</strong></td><td>Used in Arts. 29–30 (religious and linguistic minorities)</td></tr><tr><td>Martial law</td><td><strong>Not defined</strong></td><td>Used only in Art. 34</td></tr><tr><td>Anglo-Indian</td><td>Defined</td><td>Art. 366(2)</td></tr><tr><td>Money Bill</td><td>Defined</td><td>Art. 110</td></tr><tr><td>‘State’ (Part III)</td><td>Defined</td><td>Art. 12 (also applied to Part IV by Art. 36)</td></tr></table>",
+   "tags": [
+    "Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set7-5"
+  },
+  {
+   "front": "<p>Consider the following statements:</p><p>I. The Constitution provides for a Joint State Public Service Commission for two or more States.</p><p>II. A Joint State Public Service Commission is created by an Act of Parliament on the request of the legislatures of the States concerned.</p><p>III. A Joint State Public Service Commission is a statutory body, not a constitutional body.</p><p>Which of the following relationships among the above statements is/are correct?</p><p>1. Statement II explains how Statement I is put into effect.</p><p>2. Statement III follows from Statement II.</p><p>3. Statement III contradicts Statement I.</p><p>Select the answer using the code given below:</p><p>(a) 1 only<br>(b) 1 and 2<br>(c) 2 and 3<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1 and 2</strong></h3><ul><li>1 ✓ – Art. 315(2) only enables it; Parliament's law creates it.</li><li>2 ✓ – since the body itself comes from an Act of Parliament, it is statutory.</li><li>3 ✗ – no contradiction: the Constitution <em>provides for</em> the possibility, but the body is <em>created</em> by statute. (Its chairman and members are appointed by the President.)</li></ul>",
+   "tags": [
+    "Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set7-8"
+  }
+ ]
+}
