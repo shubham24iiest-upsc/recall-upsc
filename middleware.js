@@ -1,13 +1,13 @@
-// Password gate for the whole portal.
-// The password lives in the Vercel environment variable APP_PASSWORD (never in this file).
-// A correct password sets a cookie holding a hash of the password, valid for 30 days.
-// Changing APP_PASSWORD (and redeploying) logs everyone out.
+// Login gate for the whole portal.
+// The login ID and password live in the Vercel environment variables APP_USER and APP_PASSWORD (never in this file).
+// A correct ID + password sets a cookie holding a hash of both, valid for 30 days.
+// Changing either variable (and redeploying) logs every device out.
 
 const COOKIE = 'ar_auth';
 const MAX_AGE = 60 * 60 * 24 * 30;
 
-async function token(pw) {
-  const data = new TextEncoder().encode('active-recall|' + pw);
+async function token(user, pw) {
+  const data = new TextEncoder().encode('active-recall|' + String(user).trim().toLowerCase() + '|' + pw);
   const buf = await crypto.subtle.digest('SHA-256', data);
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
@@ -40,10 +40,11 @@ function loginPage(error) {
 <div class="ribbon">✦ PRELIMS NAVIGATOR PROGRAM <b>2027</b> ✦</div>
 <main><form class="card" method="POST" action="/__login">
   <h1>Active Recall</h1>
-  <p>Enter the password to open the portal.</p>
-  <input type="password" name="password" placeholder="Password" autofocus required autocomplete="current-password">
-  <button type="submit">Open portal</button>
-  ${error ? '<div class="err">Wrong password. Please try again.</div>' : ''}
+  <p>Sign in to open the portal. Your progress and topic choices are saved to your ID.</p>
+  <input type="text" name="user" placeholder="Login ID" autofocus required autocomplete="username" autocapitalize="none" spellcheck="false">
+  <input type="password" name="password" placeholder="Password" required autocomplete="current-password" style="margin-top:12px">
+  <button type="submit">Sign in</button>
+  ${error ? '<div class="err">Wrong ID or password. Please try again.</div>' : ''}
 </form></main></body></html>`;
 }
 
@@ -56,11 +57,12 @@ function html(body, status = 200, extra = {}) {
 
 export default async function middleware(request) {
   const password = process.env.APP_PASSWORD;
-  if (!password) return html('<h1>Portal locked</h1><p>No password has been set.</p>', 503);
+  const user = process.env.APP_USER;
+  if (!password || !user) return html('<h1>Portal locked</h1><p>No login has been set.</p>', 503);
 
   const url = new URL(request.url);
   if (url.pathname === '/robots.txt') return; // public, tells search engines to stay away
-  const good = await token(password);
+  const good = await token(user, password);
 
   if (url.pathname === '/__logout') {
     return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax` } });
@@ -70,7 +72,8 @@ export default async function middleware(request) {
     if (request.method !== 'POST') return Response.redirect(new URL('/', url), 303);
     const form = await request.formData();
     const given = String(form.get('password') || '');
-    if (given && (await token(given)) === good) {
+    const givenUser = String(form.get('user') || '');
+    if (given && givenUser && (await token(givenUser, given)) === good) {
       return new Response(null, {
         status: 303,
         headers: { Location: '/', 'Set-Cookie': `${COOKIE}=${good}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax` },
@@ -81,7 +84,7 @@ export default async function middleware(request) {
 
   if (readCookie(request, COOKIE) === good) return; // signed in: serve the site as normal
 
-  // Not signed in: page requests get the password screen, everything else (data, images) is refused.
+  // Not signed in: page requests get the sign-in screen, everything else (data, images) is refused.
   const wantsPage = (request.headers.get('accept') || '').includes('text/html');
-  return wantsPage ? html(loginPage(false), 200) : new Response('Password required', { status: 401, headers: { 'cache-control': 'no-store' } });
+  return wantsPage ? html(loginPage(false), 200) : new Response('Sign-in required', { status: 401, headers: { 'cache-control': 'no-store' } });
 }

@@ -43,6 +43,10 @@ aside{border-right:1px solid var(--line);padding:26px 16px 20px;display:flex;fle
 .side-card .s{font-size:12px;color:#a0584a}
 .linkbtn{margin-top:auto!important;font-size:12px;color:var(--dim);margin-top:12px;padding:4px 12px;text-align:left}
 .linkbtn:hover{color:var(--muted)}
+.syncbox{font-size:12px;color:var(--dim);padding:4px 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.syncbox a{color:var(--muted);text-decoration:underline}
+.syncbox .dot{width:7px;height:7px;border-radius:50%;background:#bbb}
+.syncbox .dot.saved{background:#2e9d5b}.syncbox .dot.saving{background:#e0a020}.syncbox .dot.offline{background:#c0392b}
 
 main{padding:40px 48px 70px;max-width:1160px;width:100%}
 .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
@@ -333,7 +337,7 @@ body.focus .flash{min-height:calc(100vh - var(--hdr) - 260px)}
 @media (max-width:820px){
   .app{grid-template-columns:1fr}
   aside{position:static;height:auto;flex-direction:row;overflow-x:auto;padding:10px;border-right:none;border-bottom:1px solid var(--line)}
-  .brand,.side-card,.navlbl,.linkbtn{display:none}
+  .brand,.side-card,.navlbl,.linkbtn,.syncbox{display:none}
   .nav{width:auto;white-space:nowrap}
   main{padding:26px 18px 60px}
   .head h1{font-size:32px}
@@ -368,6 +372,7 @@ body.focus .flash{min-height:calc(100vh - var(--hdr) - 260px)}
     <div class="navlbl">Tools</div>
     <button class="nav" data-view="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Insights</button>
     <button class="linkbtn" id="resetBtn">Reset all progress</button>
+    <div class="syncbox" id="syncBox"></div>
   </aside>
   <main id="main"></main>
 </div>
@@ -402,7 +407,50 @@ const CLEAN_TAGS=['Marked','New from notes']; // labels that show prior use – 
 const uid=()=>Math.random().toString(36).slice(2,10);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function load(){try{const s=localStorage.getItem(KEY);if(s)return JSON.parse(s)}catch(e){}return null}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}}
+function save(){ if(db){ db.updatedAt=Math.max(Date.now(),(db.updatedAt||0)+1); } try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} syncLater(); }
+/* ============ account sync ============
+   Progress, stars, edits, moves and topic choices are saved to the signed-in ID on the server,
+   so the same state appears on every device. localStorage stays as the fast local copy. */
+const SYNC={on:true,timer:null,pushing:false,state:'',at:0};
+function syncLabel(){ const el=document.getElementById('syncBox'); if(!el)return;
+  const t=SYNC.state==='saving'?'Saving…':SYNC.state==='saved'?'Saved to your ID':SYNC.state==='offline'?'Offline – saved on this device':SYNC.state==='off'?'Saved on this device':'';
+  el.innerHTML=`<span class="dot ${SYNC.state}"></span>${t}${SYNC.on?' · <a href="/__logout">Sign out</a>':''}`; }
+function setSync(st){SYNC.state=st;syncLabel();}
+/* while studying, grades are sent at most every 3 minutes (and when the session ends or the tab is hidden) to keep server calls low */
+function syncLater(){ if(!SYNC.on)return; clearTimeout(SYNC.timer); setSync('saving');
+  const wait=(typeof view!=='undefined'&&view==='study')?Math.max(1500,180000-(Date.now()-(SYNC.last||0))):1500;
+  SYNC.timer=setTimeout(pushState,wait); }
+function syncNow(){ if(SYNC.on&&db&&SYNC.at!==db.updatedAt){ clearTimeout(SYNC.timer); pushState(); } }
+async function pullState(){
+  try{ const r=await fetch('/api/state',{cache:'no-store',credentials:'same-origin'});
+    if(r.status===401){ location.reload(); return undefined; }
+    if(!r.ok){ if(r.status===404){SYNC.on=false;setSync('off');} else setSync('offline'); return undefined; }
+    return await r.json(); }catch(e){ setSync('offline'); return undefined; } }
+async function pushState(keepalive){
+  if(!SYNC.on||!db)return; if(SYNC.pushing){ SYNC.timer=setTimeout(pushState,800); return; }
+  if(!db.updatedAt){ db.updatedAt=Date.now(); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} }
+  SYNC.pushing=true; SYNC.last=Date.now(); const sent=db.updatedAt;
+  try{ const r=await fetch('/api/state',{method:'PUT',headers:{'content-type':'application/json'},body:JSON.stringify({updatedAt:sent,db}),keepalive:!!keepalive&&JSON.stringify(db).length<60000,credentials:'same-origin'});
+    if(r.status===409){ const s=await pullState(); if(s&&s.db){ adoptState(s); } }
+    else if(r.status===401){ location.reload(); }
+    else if(r.ok){ SYNC.at=sent; setSync(db.updatedAt===sent?'saved':'saving'); }
+    else setSync('offline');
+  }catch(e){ setSync('offline'); }
+  SYNC.pushing=false; }
+function adoptState(s){ db=s.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} SYNC.at=db.updatedAt; setSync('saved');
+  if(view!=='study'){ closeModal(); render(); } }
+const studied=d=>d&&d.cards?d.cards.filter(c=>c.state&&c.state!=='new').length:0;
+/* pick between this device's copy and the copy saved to the ID */
+function chooseState(local,remote){
+  if(!remote||!remote.db) return {use:'local'};
+  if(!local) return {use:'remote'};
+  if(!local.updatedAt) return studied(remote.db)>=studied(local)?{use:'remote'}:{use:'local'}; // device never synced before
+  return (remote.updatedAt||0)>local.updatedAt?{use:'remote'}:{use:'local'}; }
+document.addEventListener('visibilitychange',async()=>{
+  if(!SYNC.on||!db)return;
+  if(document.visibilityState==='hidden'){ if(SYNC.at!==db.updatedAt){ clearTimeout(SYNC.timer); pushState(true); } return; }
+  if(SYNC.pushing||SYNC.at!==db.updatedAt)return;
+  const s=await pullState(); if(s&&s.db&&(s.updatedAt||0)>(db.updatedAt||0)) adoptState(s); });
 
 /* ============ seed data ============ */
 function seed(){
@@ -539,7 +587,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();$('#li
 document.addEventListener('click',e=>{const im=e.target.closest('.rich img'); if(!im||im.closest('.ed'))return; const lb=$('#lightbox'); lb.querySelector('img').src=im.src; lb.classList.add('show');});
 const VIEWS=['home','revise','decks','browse','stats'];
 let view='home', studyState=null, browseDeck='', reviseFilter='all', browseQ='', browseTopic='';
-function go(v,arg){view=v; if(v!=='study')studyState=null; if(v==='browse'&&arg!==undefined){browseDeck=arg;browseTopic='';} closeModal(); render(); if(VIEWS.includes(v)){try{history.replaceState(null,'','#'+v)}catch(e){}} window.scrollTo(0,0);}
+function go(v,arg){if(view==='study'&&v!=='study')setTimeout(syncNow,0); view=v; if(v!=='study')studyState=null; if(v==='browse'&&arg!==undefined){browseDeck=arg;browseTopic='';} closeModal(); render(); if(VIEWS.includes(v)){try{history.replaceState(null,'','#'+v)}catch(e){}} window.scrollTo(0,0);}
 document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>go(b.dataset.view));
 const deckVars=d=>d?`--c:${d.c};--bgc:${d.bg}`:'';
 
@@ -808,7 +856,9 @@ function openRevise(deckId){
   const cs=cardsFor({deck:deckId});
   const has=b=>cs.some(c=>batchOf(c)===b);
   const tab=has('PNP 2027')?'PNP 2027':'PNP 2026';
-  rv={deck:deckId,tab,sel:new Set(cs.filter(c=>batchOf(c)===tab).flatMap(c=>topicsOf(c).map(t=>rvKey(c,t)))),n:20,order:'smart'};
+  const saved=db.rvPrefs&&db.rvPrefs[deckId];
+  rv=saved?{deck:deckId,tab:has(saved.tab)?saved.tab:tab,sel:new Set(saved.sel||[]),n:saved.n||20,order:saved.order||'smart'}
+          :{deck:deckId,tab,sel:new Set(cs.filter(c=>batchOf(c)===tab).flatMap(c=>topicsOf(c).map(t=>rvKey(c,t)))),n:20,order:'smart'};
   drawRevise();
 }
 function rvPool(){ return cardsFor({deck:rv.deck}).filter(c=>topicsOf(c).some(t=>rv.sel.has(rvKey(c,t)))); }
@@ -823,7 +873,10 @@ function rvQueue(){
   const mix={due:pick.filter(c=>isDue(c,now)).length,new:pick.filter(c=>c.state==='new').length}; mix.extra=pick.length-mix.due-mix.new;
   return {pick,mix,poolSize:pool.length};
 }
+function rvRemember(){ const p={tab:rv.tab,sel:[...rv.sel].sort(),n:rv.n,order:rv.order}; db.rvPrefs=db.rvPrefs||{};
+  if(JSON.stringify(db.rvPrefs[rv.deck])!==JSON.stringify(p)){ db.rvPrefs[rv.deck]=p; save(); } }
 function drawRevise(){
+  rvRemember();
   const d=deckOf(rv.deck), now=Date.now(), cs=cardsFor({deck:rv.deck});
   const bt={}; BATCHES.forEach(b=>bt[b]={n:0,sel:0});
   cs.forEach(c=>bt[batchOf(c)]&&bt[batchOf(c)].n++);
@@ -944,7 +997,11 @@ function stripMistakes(target){ let n=0; target.cards.forEach(c=>{ if(c.back&&c.
 async function freshData(){const d=seed(); await addShippedDecks(d); await applyPacks(d); applyMoves(d); return d;}
 $('#resetBtn').onclick=async(e)=>{const b=e.currentTarget; if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to reset everything';setTimeout(()=>{delete b.dataset.arm;b.textContent='Reset all progress'},3500);return}
   delete b.dataset.arm;b.textContent='Reset all progress'; db=await freshData();save();go('home');toast('All progress reset – every card is new again')};
-(async()=>{ if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home'); })();
+(async()=>{ setSync('saving');
+  const remote=await Promise.race([pullState(),new Promise(r=>setTimeout(()=>r(undefined),6000))]);
+  if(remote!==undefined&&SYNC.on){ if(chooseState(db,remote).use==='remote'){ db=remote.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} SYNC.at=db.updatedAt; } }
+  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
+  if(SYNC.on){ if(SYNC.at!==db.updatedAt) pushState(); else setSync('saved'); } })();
 </script>
 </body>
 </html>
