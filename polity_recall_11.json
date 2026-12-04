@@ -1,0 +1,17 @@
+{
+ "pack": "polity-recall-11",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>This body was first set up in 1964 by an executive resolution, on the recommendation of the Santhanam Committee, and was given statutory status in 2003. It oversees how Central Government ministries and departments deal with corruption by their officials, and it has superintendence over the Delhi Special Police Establishment in corruption cases. Its head is chosen by a committee of the Prime Minister, the Union Home Minister and the Leader of the Opposition in the Lok Sabha.</p><p>Which body is being described?</p><p>(a) Central Bureau of Investigation<br>(b) Central Vigilance Commission<br>(c) Lokpal<br>(d) Central Information Commission</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Central Vigilance Commission</strong></h3><p><strong>CVC</strong> – CVC Act, 2003. The CBI was also set up by resolution (1963) but is the investigating agency the CVC supervises; the Lokpal is from 2013 and its selection committee includes the CJI and Speaker.</p>",
+   "tags": [
+    "Non Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set8-2"
+  }
+ ]
+}
