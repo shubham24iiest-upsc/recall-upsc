@@ -1,0 +1,17 @@
+{
+ "pack": "polity-recall-8",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> A State Legislature can impose reasonable restrictions on trade with other States in the public interest, but such a bill can be introduced only with the previous sanction of the President.</p><p><strong>Statement-II:</strong> Article 301 declares that trade, commerce and intercourse throughout the territory of India shall be free.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct and Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Both Statement-I and Statement-II are correct and Statement-II does not explain Statement-I</strong></h3><p>Both are correct. Statement-I is Art. 304(b) – an <strong>exception</strong> to the freedom in Art. 301 (Statement-II), so II does not explain I. Parliament too can restrict inter-State trade in the public interest (Art. 302).</p>",
+   "tags": [
+    "Inter State Relations"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set6-10"
+  }
+ ]
+}
