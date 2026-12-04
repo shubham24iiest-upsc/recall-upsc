@@ -1,0 +1,17 @@
+{
+ "pack": "polity-recall-10",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>This provision allows the President to give the Governors of two States a special responsibility to set up separate development boards for different regions of their States, to ensure equitable allocation of funds for development, and adequate facilities for technical education, vocational training and employment in those regions. A report on the working of each board is placed before the State Legislative Assembly every year.</p><p>Which provision is being described?</p><p>(a) Article 371(2) – Maharashtra and Gujarat<br>(b) Article 371J – Karnataka<br>(c) Article 371D – Andhra Pradesh and Telangana<br>(d) Article 371A – Nagaland</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Article 371(2) – Maharashtra and Gujarat</strong></h3><p><strong>Art. 371(2)</strong>: Vidarbha, Marathwada and the rest of Maharashtra; Saurashtra, Kutch and the rest of Gujarat. Art. 371J is similar but for <em>one</em> region of <em>one</em> State (Hyderabad-Karnataka).</p>",
+   "tags": [
+    "Special Provisions"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set8-8"
+  }
+ ]
+}
