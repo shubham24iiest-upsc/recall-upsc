@@ -195,6 +195,7 @@ code{background:#f3f1ec;padding:1px 6px;border-radius:5px;font-size:12.5px}
 .topic.on .box::after{content:"✓"}
 .topic .n{margin-left:auto;white-space:nowrap;font-size:11.5px;color:var(--muted);font-weight:700}
 .topic .d{font-size:10.5px;color:#b9473a;font-weight:800;margin-left:6px}
+.topic.starcat{background:#fff8e1;border-color:#f0d88a}.topic.starcat.on{background:#fff0bf;border-color:#e0b43a}
 .btabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:16px;background:#f3f0ea}
 .btabs button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 14px;border-radius:12px;font-weight:800;font-size:14px;color:var(--muted);text-align:left}
 .btabs button small{font-size:11.5px;font-weight:600;color:var(--muted)}
@@ -885,7 +886,8 @@ function drawRevise(){
   cs.forEach(c=>bt[batchOf(c)]&&bt[batchOf(c)].n++);
   [...rv.sel].forEach(k=>{const b=k.split('|')[0]; if(bt[b])bt[b].sel++;});
   const topicStats={}; cs.filter(c=>batchOf(c)===rv.tab).forEach(c=>topicsOf(c).forEach(t=>{const s=topicStats[t]||(topicStats[t]={n:0,due:0});s.n++;if(isDue(c,now))s.due++;}));
-  const topics=Object.keys(topicStats).sort((a,b)=>topicStats[b].n-topicStats[a].n||a.localeCompare(b));
+  if(!topicStats['Marked'])topicStats['Marked']={n:0,due:0}; // starred cards always shown as a category
+  const topics=Object.keys(topicStats).sort((a,b)=>(b==='Marked')-(a==='Marked')||topicStats[b].n-topicStats[a].n||a.localeCompare(b));
   rvTopicList=topics; const selHere=topics.filter(t=>rv.sel.has(rv.tab+'|'+t)).length;
   const {pick,mix,poolSize}=rvQueue();
   const presets=[10,20,30,50];
@@ -901,7 +903,7 @@ function drawRevise(){
       <div class="lbl" style="margin-top:12px"><span style="text-transform:none;letter-spacing:0;font-weight:600">${rv.tab}: ${selHere} of ${topics.length} topics selected</span>
       <span><button onclick="rvTopicList.forEach(t=>rv.sel.add(rv.tab+'|'+t));drawRevise()">Select all</button> · <button onclick="rvTopicList.forEach(t=>rv.sel.delete(rv.tab+'|'+t));drawRevise()">Clear</button></span></div>
       ${topics.length?'':`<p class="muted" style="font-size:13px">No ${rv.tab} cards in this subject yet.</p>`}
-      <div class="topics-list">${topics.map((t,i)=>`<div class="topic ${rv.sel.has(rv.tab+'|'+t)?'on':''}" onclick="rvToggle(${i})"><span class="box"></span><span>${esc(t)}</span><span class="n">${topicStats[t].n}${topicStats[t].due?`<span class="d">${topicStats[t].due} due</span>`:''}</span></div>`).join('')}</div></div>
+      <div class="topics-list">${topics.map((t,i)=>`<div class="topic ${t==='Marked'?'starcat':''} ${rv.sel.has(rv.tab+'|'+t)?'on':''}" onclick="rvToggle(${i})" ${t==='Marked'&&!topicStats[t].n?'title="Star cards in the Card library to fill this"':''}><span class="box"></span><span>${t==='Marked'?'★ Starred cards':esc(t)}</span><span class="n">${topicStats[t].n}${topicStats[t].due?`<span class="d">${topicStats[t].due} due</span>`:''}</span></div>`).join('')}</div></div>
     <div class="rv-sec"><div class="lbl"><span>Order</span></div>
       <div class="seg"><button class="${rv.order==='smart'?'on':''}" onclick="rv.order='smart';drawRevise()">Due first</button><button class="${rv.order==='shuffle'?'on':''}" onclick="rv.order='shuffle';drawRevise()">Shuffle</button></div></div>
     <div class="rv-sum"><span><b>${pick.length} question${pick.length===1?'':'s'}</b> · ${mix.due} due · ${mix.new} new${mix.extra?` · ${mix.extra} extra practice`:''}</span><span>≈ ${Math.max(1,Math.round(pick.length*8/60))} min</span></div>
