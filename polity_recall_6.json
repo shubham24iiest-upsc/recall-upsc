@@ -1,0 +1,37 @@
+{
+ "pack": "polity-recall-6",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>[UPSC CDS II 2026] Consider the following statements about the administration and control of Scheduled Areas:</p><p>1. The Governors of each State having Scheduled Areas therein shall, annually or whenever so required by the President, make a report to the President regarding the administration of the Scheduled Areas in that State.</p><p>2. The Executive Power of the Union shall extend to the giving of directions to the States as to the administration of the Scheduled Areas.</p><p>Which of the statements given above is/are correct?</p><p>(a) 1 only<br>(b) 2 only<br>(c) Both 1 and 2<br>(d) Neither 1 nor 2</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Both 1 and 2</strong></h3><p>Both are in <strong>Para 3 of the Fifth Schedule</strong>: the Governor reports to the President, and the Union's executive power extends to giving directions to the State on administering these areas.</p>",
+   "tags": [
+    "Schedule Areas"
+   ],
+   "batch": "PNP 2027",
+   "stage": "PYQ",
+   "draft_id": "set4-4"
+  },
+  {
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> The Chairman and members of a State Public Service Commission are appointed by the Governor, but can be removed only by the President.</p><p><strong>Statement-II:</strong> Members of a State Public Service Commission hold office during the pleasure of the Governor.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct and Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Statement-I is correct but Statement-II is incorrect</strong></h3><p>Art. 316–317: the Governor appoints, but only the <strong>President</strong> removes (for misbehaviour after a Supreme Court inquiry, or for insolvency, paid employment, infirmity). They hold office for 6 years or till 62 – <strong>not</strong> at anyone's pleasure; that is the security of tenure. The Governor can only suspend during the SC inquiry.</p>",
+   "tags": [
+    "Constitutional Bodies"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set4-7"
+  },
+  {
+   "front": "<p>‘X’ said that the State Election Commission conducts elections to both the Panchayats and the Municipalities. ‘Y’ added that it also conducts the elections to a State Legislative Council from local authorities' constituencies, since the voters there are members of local bodies.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only ‘X’ is correct<br>(b) Only ‘Y’ is correct<br>(c) Both ‘X’ and ‘Y’ are correct<br>(d) Neither ‘X’ nor ‘Y’ is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Only ‘X’ is correct</strong></h3><p>X ✓ – Art. 243ZA gives Municipal elections to the SEC as well. Y ✗ – Legislative Council elections, including local authorities' constituencies, are conducted by the <strong>Election Commission of India</strong> (Art. 324). Who votes does not decide who conducts.</p>",
+   "tags": [
+    "Municipalities"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set4-16"
+  }
+ ]
+}
