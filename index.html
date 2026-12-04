@@ -815,6 +815,9 @@ const MOVES_2027={
   'polity:1iuelywplk9':'Parliament',           // Consolidated / Contingency / Public Account funds
   'polity:1ubuhc83d2i':'Parliament',           // ways Lok Sabha expresses lack of confidence
   'polity:vp73f3sxms':'Amendment',             // types of majority with constitutional examples
+  'polity:10hsirode8x':'Schedule Areas',        // PESA areas
+  'polity:8tv7gcizw6':'Constitutional Bodies',  // changes to CEC/EC appointment procedure
+  'polity:262xpfqgogk':'Non Constitutional Bodies', // CBI's source of power, statutory or not
 };
 function cardKey(c){ let t=plain(c.front).replace(/\s+/g,' ').trim().toLowerCase().slice(0,300); if(!t){ const m=(c.front||'').match(/src="([^"]+)"/); t='img:'+(m?m[1].split('/').pop():''); } let h1=0xdeadbeef,h2=0x41c6ce57;
   for(let i=0;i<t.length;i++){const ch=t.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
