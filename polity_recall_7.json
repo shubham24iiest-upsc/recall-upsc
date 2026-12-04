@@ -1,0 +1,27 @@
+{
+ "pack": "polity-recall-7",
+ "deck": "polity",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>Consider the following statements:</p><p>I. The 73rd Amendment gave Panchayats constitutional status as institutions of self-government.</p><p>II. Even after the 73rd Amendment, the functions actually transferred to Panchayats vary widely from State to State.</p><p>III. Article 243G says that the State Legislature <em>may</em> endow Panchayats with powers, including on the subjects in the Eleventh Schedule.</p><p>Which of the following relationships among the above statements is/are correct?</p><p>1. Statement III explains Statement II.</p><p>2. Statement II contradicts Statement I.</p><p>3. Statement III limits the practical effect of Statement I.</p><p>Select the answer using the code given below:</p><p>(a) 1 only<br>(b) 1 and 3<br>(c) 2 and 3<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1 and 3</strong></h3><ul><li>1 ✓ – because devolution is left to each State (‘may’), States differ in what they transfer.</li><li>2 ✗ – II does not contradict I: Panchayats keep their constitutional status (elections, SEC, SFC, reservations are compulsory) even where few functions are transferred.</li><li>3 ✓ – constitutional status without compulsory devolution limits how much self-government Panchayats actually get.</li></ul>",
+   "tags": [
+    "Panchayat"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-1"
+  },
+  {
+   "front": "<p>Three students compare the legislatures of Union Territories:</p><p>‘X’: The Delhi Legislative Assembly cannot make laws on public order, police and land.</p><p>‘Y’: The Puducherry Legislative Assembly can make laws on matters in the State and Concurrent Lists, but a law of Parliament prevails over it.</p><p>‘Z’: The Legislative Assembly of the Union Territory of Jammu and Kashmir can make laws on police and public order.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) All three are correct<br>(d) Only X is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Only X and Y are correct</strong></h3><ul><li>X ✓ – Art. 239AA(3)(a) excludes public order, police and land.</li><li>Y ✓ – Government of Union Territories Act, 1963.</li><li>Z ✗ – under the J&K Reorganisation Act, 2019, the Assembly can legislate on the State List <strong>except public order and police</strong>.</li></ul>",
+   "tags": [
+    "Union Territory"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-7"
+  }
+ ]
+}
