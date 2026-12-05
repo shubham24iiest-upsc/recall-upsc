@@ -1,10 +1,10 @@
 // Saves and loads the portal's progress for the signed-in ID.
 // Every save is written as a new file named after its time (state/<time>.json),
-// so a read never sees an old cached copy, and the last 30 saves are kept as backups.
+// so a read never sees an old cached copy, and the last 150 saves are kept as backups.
 
 const COOKIE = 'ar_auth';
 const PREFIX = 'state/';
-const KEEP = 30;
+const KEEP = 150;
 
 async function token(user, pw) {
   const data = new TextEncoder().encode('active-recall|' + String(user).trim().toLowerCase() + '|' + pw);
@@ -38,6 +38,19 @@ const stamp = p => Number((p.match(/state\/(\d+)/) || [])[1] || 0);
 export async function handle(req, blob, env) {
   if (!(await signedIn(req, env))) return json({ error: 'Sign-in required' }, 401);
 
+  if (req.method === 'GET' && new URL(req.url).searchParams.get('stars')) {
+    // Starred cards found in any kept backup – used to recover stars lost when one device overwrote another.
+    const all = await saves(blob), ids = new Set();
+    for (const b of all) {
+      try {
+        const r = await blob.get(b.pathname, { access: 'private' });
+        const d = JSON.parse(await new Response(r.stream).text()).db;
+        (d.cards || []).forEach(c => { if ((c.tags || []).includes('Marked')) ids.add(c.id); });
+      } catch {}
+    }
+    return json({ ids: [...ids], saves: all.length, oldest: all.length ? stamp(all[all.length - 1].pathname) : 0 });
+  }
+
   if (req.method === 'GET') {
     const all = await saves(blob);
     if (!all.length) return json({ updatedAt: 0, db: null });
@@ -54,7 +67,9 @@ export async function handle(req, blob, env) {
     if (!t || !body.db || !Array.isArray(body.db.cards)) return json({ error: 'Bad data' }, 400);
     const all = await saves(blob);
     const latest = all.length ? stamp(all[0].pathname) : 0;
-    if (latest > t && !body.force) return json({ error: 'stale', updatedAt: latest }, 409); // another device saved something newer
+    // Another device saved since this device's last agreed copy: the client merges and sends again.
+    const conflict = typeof body.baseAt === 'number' ? (latest && latest !== body.baseAt && latest !== t) : latest > t;
+    if (conflict && !body.force) return json({ error: 'conflict', updatedAt: latest }, 409);
     if (latest === t) return json({ ok: true, updatedAt: t });
     await blob.put(PREFIX + String(t).padStart(15, '0') + '.json', text, {
       access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true,

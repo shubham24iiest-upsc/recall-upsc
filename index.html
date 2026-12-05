@@ -413,6 +413,31 @@ function save(){ if(db){ db.updatedAt=Math.max(Date.now(),(db.updatedAt||0)+1); 
    Progress, stars, edits, moves and topic choices are saved to the signed-in ID on the server,
    so the same state appears on every device. localStorage stays as the fast local copy. */
 const SYNC={on:true,timer:null,pushing:false,state:'',at:0};
+/* 'base' = the last copy this device and the server agreed on. When another device has saved since then,
+   the two copies are merged card by card: whichever side changed a card since the base wins, so an edit on one
+   device is not wiped out by a stale copy from another (e.g. a classroom board left open). */
+const BASE_KEY=KEY+'-base';
+function loadBase(){ try{ const t=localStorage.getItem(BASE_KEY); return t?JSON.parse(t):null; }catch(e){ return null; } }
+function setBase(text){ try{ localStorage.setItem(BASE_KEY,text); }catch(e){} }
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function mergeStates(base,local,remote){
+  base=base||{}; const out={...remote};
+  for(const k of new Set([...Object.keys(local),...Object.keys(remote)])){
+    if(k==='cards'||k==='updatedAt')continue;
+    if(k==='packs'){ out.packs=[...new Set([...(remote.packs||[]),...(local.packs||[])])]; continue; }
+    if(k==='rvPrefs'){ const o={...(remote.rvPrefs||{})}; const lb=(base.rvPrefs||{}), ll=(local.rvPrefs||{});
+      for(const d in ll){ if(!same(ll[d],lb[d])) o[d]=ll[d]; } out.rvPrefs=o; continue; }
+    out[k]=same(local[k],base[k])?remote[k]:local[k];
+  }
+  const B=new Map((base.cards||[]).map(c=>[c.id,c])), L=new Map((local.cards||[]).map(c=>[c.id,c])), R=new Map((remote.cards||[]).map(c=>[c.id,c]));
+  const ids=[...(remote.cards||[]).map(c=>c.id),...(local.cards||[]).map(c=>c.id).filter(id=>!R.has(id))];
+  out.cards=[];
+  for(const id of ids){ const b=B.get(id), l=L.get(id), r=R.get(id);
+    if(l&&r){ const lc=!same(l,b), rc=!same(r,b); out.cards.push(lc&&!rc?l:(!lc&&rc?r:(lc?l:r))); }
+    else if(l){ if(!(b&&same(l,b))) out.cards.push(l); }      // deleted on the other device unless changed here
+    else if(r){ if(!(b&&same(r,b))) out.cards.push(r); } }    // deleted here unless changed there
+  out.updatedAt=Math.max(local.updatedAt||0,remote.updatedAt||0)+1;
+  return out; }
 function syncLabel(){ const el=document.getElementById('syncBox'); if(!el)return;
   const t=SYNC.state==='saving'?'Saving…':SYNC.state==='saved'?'Saved to your ID':SYNC.state==='offline'?'Offline – saved on this device':SYNC.state==='off'?'Saved on this device':'';
   el.innerHTML=`<span class="dot ${SYNC.state}"></span>${t}${SYNC.on?' · <a href="/__logout">Sign out</a>':''}`; }
@@ -430,15 +455,19 @@ async function pullState(){
 async function pushState(keepalive){
   if(!SYNC.on||!db)return; if(SYNC.pushing){ SYNC.timer=setTimeout(pushState,800); return; }
   if(!db.updatedAt){ db.updatedAt=Date.now(); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} }
-  SYNC.pushing=true; SYNC.last=Date.now(); const sent=db.updatedAt;
-  try{ const r=await fetch('/api/state',{method:'PUT',headers:{'content-type':'application/json'},body:JSON.stringify({updatedAt:sent,db}),keepalive:!!keepalive&&JSON.stringify(db).length<60000,credentials:'same-origin'});
-    if(r.status===409){ const s=await pullState(); if(s&&s.db){ adoptState(s); } }
+  SYNC.pushing=true; SYNC.last=Date.now(); const sent=db.updatedAt; const base=loadBase();
+  const text=JSON.stringify({updatedAt:sent,db});
+  let retry=false;
+  try{ const r=await fetch('/api/state',{method:'PUT',headers:{'content-type':'application/json'},body:JSON.stringify({updatedAt:sent,baseAt:base?base.updatedAt:0,db}),keepalive:!!keepalive&&text.length<60000,credentials:'same-origin'});
+    if(r.status===409){ const s=await pullState();
+      if(s&&s.db){ db=mergeStates(base&&base.db,db,s.db); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} setBase(JSON.stringify(s));
+        if(view!=='study'&&!document.querySelector('.ed-wrap')){ render(); } retry=(SYNC.tries=(SYNC.tries||0)+1)<4; } }
     else if(r.status===401){ location.reload(); }
-    else if(r.ok){ SYNC.at=sent; setSync(db.updatedAt===sent?'saved':'saving'); }
+    else if(r.ok){ SYNC.tries=0; SYNC.at=sent; setBase(text); setSync(db.updatedAt===sent?'saved':'saving'); }
     else setSync('offline');
   }catch(e){ setSync('offline'); }
-  SYNC.pushing=false; }
-function adoptState(s){ db=s.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} SYNC.at=db.updatedAt; setSync('saved');
+  SYNC.pushing=false; if(retry) pushState(); }
+function adoptState(s){ db=s.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} setBase(JSON.stringify(s)); SYNC.at=db.updatedAt; setSync('saved');
   if(view!=='study'){ closeModal(); render(); } }
 const studied=d=>d&&d.cards?d.cards.filter(c=>c.state&&c.state!=='new').length:0;
 /* pick between this device's copy and the copy saved to the ID */
@@ -1007,9 +1036,25 @@ $('#resetBtn').onclick=async(e)=>{const b=e.currentTarget; if(!b.dataset.arm){b.
   delete b.dataset.arm;b.textContent='Reset all progress'; db=await freshData();save();go('home');toast('All progress reset – every card is new again')};
 (async()=>{ setSync('saving');
   const remote=await Promise.race([pullState(),new Promise(r=>setTimeout(()=>r(undefined),6000))]);
-  if(remote!==undefined&&SYNC.on){ if(chooseState(db,remote).use==='remote'){ db=remote.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} SYNC.at=db.updatedAt; } }
+  if(remote!==undefined&&SYNC.on&&remote.db){ const base=loadBase();
+    if(db&&base&&db.updatedAt&&db.updatedAt!==base.updatedAt&&remote.updatedAt!==base.updatedAt){
+      db=mergeStates(base.db,db,remote.db); setBase(JSON.stringify(remote)); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} }   // both sides changed
+    else if(chooseState(db,remote).use==='remote'){ db=remote.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} setBase(JSON.stringify(remote)); SYNC.at=db.updatedAt; } }
   if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
-  if(SYNC.on){ if(SYNC.at!==db.updatedAt) pushState(); else setSync('saved'); } })();
+  if(SYNC.on){ if(SYNC.at!==db.updatedAt) pushState(); else setSync('saved'); setTimeout(checkLostStars,2500); } })();
+/* one-time check (5 Dec 2026): stars lost when a stale device overwrote newer progress */
+async function checkLostStars(){
+  if(!SYNC.on||!db||db.starCheck1)return;
+  try{ const r=await fetch('/api/state?stars=1',{cache:'no-store',credentials:'same-origin'}); if(!r.ok)return;
+    const res=await r.json(); const lost=db.cards.filter(c=>res.ids.includes(c.id)&&!isMarked(c));
+    if(!lost.length){ db.starCheck1=true; save(); return; }
+    window._lostStars=lost.map(c=>c.id);
+    modal(`<h2>Restore ${lost.length} starred card${lost.length>1?'s':''}?</h2><p class="muted">These cards were starred in an earlier save to your ID but are not starred now. This can happen when another device saved an older copy.</p>
+      <div style="max-height:46vh;overflow:auto;margin:12px 0">${lost.map(c=>`<div style="padding:8px 0;border-bottom:1px solid var(--line)"><span style="color:#e0a400">★</span> ${esc(plain(c.front).slice(0,110))} <span class="muted" style="font-size:12px">· ${esc(deckOf(c.deckId).name)}</span></div>`).join('')}</div>
+      <div class="row"><button class="btn" onclick="db.starCheck1=true;save();closeModal()">No thanks</button><button class="btn gold" onclick="restoreStars()">Restore stars</button></div>`);
+  }catch(e){} }
+function restoreStars(){ (window._lostStars||[]).forEach(id=>{ const c=db.cards.find(x=>x.id===id); if(c&&!isMarked(c)) c.tags=[...(c.tags||[]),'Marked']; });
+  db.starCheck1=true; save(); closeModal(); render(); toast('Stars restored'); }
 </script>
 </body>
 </html>

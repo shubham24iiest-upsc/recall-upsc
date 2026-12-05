@@ -16,4 +16,4 @@ Login and saving:
  - The site asks for a Login ID and password (Vercel environment variables APP_USER and APP_PASSWORD).
  - Progress, stars, card edits, moves and Revise topic choices are saved to that ID in a private
    Vercel Blob store (api/state.js), so they appear on every device after signing in.
-   The last 30 saves are kept under state/ in the store as backups.
+   The last 150 saves are kept under state/ in the store as backups.
