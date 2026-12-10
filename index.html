@@ -491,12 +491,6 @@ function seed(){
     const c={id:uid(),deckId,front,back,tags:[topic],stage,state:'new',s:0,d:5,due:now,reps:0,lapses:0,last:null};
     cards.push(c);
   };
-  // Economy
-  C('economy','What is the repo rate?','The rate at which the RBI lends short-term funds to commercial banks against government securities.','Monetary Policy','',5);
-  C('economy','Who chairs the Monetary Policy Committee, and how many members does it have?','The RBI Governor; six members (three from the RBI, three appointed by the Centre).','Monetary Policy','');
-  C('economy','How is fiscal deficit calculated?','Total expenditure − (revenue receipts + non-debt capital receipts). It shows the government’s total borrowing requirement.','Public Finance','',11);
-  C('economy','What does the GDP deflator measure?','The price level of all final goods and services in the economy: (nominal GDP ÷ real GDP) × 100.','National Income','');
-  C('economy','What is the Cash Reserve Ratio (CRR)?','The share of a bank’s net demand and time liabilities that it must keep as cash with the RBI.','Banking','',7);
   // Modern History
   C('modern','When and where was the INC founded, and who was its first president?','1885, Bombay — W.C. Bonnerjee presided over the first session.','Moderate Phase','',7);
   C('modern','Who announced the Partition of Bengal, and when?','Lord Curzon, 1905.','Swadeshi Movement','',15);
@@ -855,6 +849,9 @@ function cardKey(c){ let t=plain(c.front).replace(/\s+/g,' ').trim().toLowerCase
   for(let i=0;i<t.length;i++){const ch=t.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
   h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909); h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
   return (c.deckId+':'+(4294967296*(2097151&h2)+(h1>>>0)).toString(36)); }
+/* the 5 sample Economy cards are replaced by the real deck (economy_1.json, 10 Dec 2026) */
+const DEMO_ECON=["What is the repo rate?", "Who chairs the Monetary Policy Committee, and how many members does it have?", "How is fiscal deficit calculated?", "What does the GDP deflator measure?", "What is the Cash Reserve Ratio (CRR)?"];
+function dropDemoEcon(target){ const n=target.cards.length; target.cards=target.cards.filter(c=>!(c.deckId==='economy'&&DEMO_ECON.includes(c.front))); return n-target.cards.length; }
 function applyMoves(target){ let n=0; target.cards.forEach(c=>{ if(c.moved&&MOVES_2027[cardKey(c)]!==undefined){ delete c.moved; delete c.prevTags; n++; } if(c.batch)return; const t=MOVES_2027[cardKey(c)]; if(t!==undefined){c.batch='PNP 2027'; if(t&&!(c.tags||[]).includes(t))c.tags=[t]; n++;} }); return n; }
 function moveBtn(c,cls){
   if(batchOf(c)==='PNP 2026') return `<button class="${cls||'tile-move'}" title="Move this card to PNP 2027" onclick="event.stopPropagation();openMove('${c.id}')">→ PNP 2027</button>`;
@@ -1011,7 +1008,7 @@ function saveCard(){const f=$('#cf').value.trim(), b=$('#cb').value.trim(); if(!
 
 /* ============ boot ============ */
 /* Extra card packs (cards made from your notes, etc). Added on top of existing data — progress, stars and edits are kept. */
-const PACKS=['polity_notes_1.json','polity_recall_1.json','polity_recall_2.json','polity_recall_3.json','polity_recall_4.json','polity_recall_5.json','polity_recall_6.json','polity_recall_7.json','polity_recall_8.json','polity_recall_9.json','polity_recall_10.json','polity_recall_11.json'];
+const PACKS=['polity_notes_1.json','polity_recall_1.json','polity_recall_2.json','polity_recall_3.json','polity_recall_4.json','polity_recall_5.json','polity_recall_6.json','polity_recall_7.json','polity_recall_8.json','polity_recall_9.json','polity_recall_10.json','polity_recall_11.json','economy_1.json'];
 async function applyPacks(target){
   target.packs=target.packs||[]; let added=0;
   for(const file of PACKS){
@@ -1040,7 +1037,7 @@ $('#resetBtn').onclick=async(e)=>{const b=e.currentTarget; if(!b.dataset.arm){b.
     if(db&&base&&db.updatedAt&&db.updatedAt!==base.updatedAt&&remote.updatedAt!==base.updatedAt){
       db=mergeStates(base.db,db,remote.db); setBase(JSON.stringify(remote)); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} }   // both sides changed
     else if(chooseState(db,remote).use==='remote'){ db=remote.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} setBase(JSON.stringify(remote)); SYNC.at=db.updatedAt; } }
-  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
+  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(dropDemoEcon(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
   if(SYNC.on){ if(SYNC.at!==db.updatedAt) pushState(); else setSync('saved'); setTimeout(checkLostStars,2500); } })();
 /* one-time check (5 Dec 2026): stars lost when a stale device overwrote newer progress */
 async function checkLostStars(){
