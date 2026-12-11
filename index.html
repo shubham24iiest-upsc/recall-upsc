@@ -844,6 +844,12 @@ const MOVES_2027={
   'polity:262xpfqgogk':'Non Constitutional Bodies', // CBI's source of power, statutory or not
   'polity:fxu18qgkdx':'Attorney General',       // PYQ 2022 on the Attorney General
   'polity:16kmyzs845r':'Election',              // Delimitation Commission function and composition
+  'economy:1f0tkw9ky2f':'Inflation',            // Headline vs core vs refined core
+  'economy:45nne48ivi':'National Income Accounting', // PPC points on/inside/outside
+  'economy:qt6khjc60u':'Inflation',             // Index RBI uses for inflation targeting
+  'economy:1vvrt7yjve':'Inflation',             // Indirect taxes and WPI
+  'economy:1jbfdnwmwsh':'Inflation',            // Why PPI is better
+  'economy:17xg5vm7v5c':'Inflation',            // Disinflation vs deflation
 };
 function cardKey(c){ let t=plain(c.front).replace(/\s+/g,' ').trim().toLowerCase().slice(0,300); if(!t){ const m=(c.front||'').match(/src="([^"]+)"/); t='img:'+(m?m[1].split('/').pop():''); } let h1=0xdeadbeef,h2=0x41c6ce57;
   for(let i=0;i<t.length;i++){const ch=t.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677);}
