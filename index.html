@@ -1008,7 +1008,7 @@ function saveCard(){const f=$('#cf').value.trim(), b=$('#cb').value.trim(); if(!
 
 /* ============ boot ============ */
 /* Extra card packs (cards made from your notes, etc). Added on top of existing data — progress, stars and edits are kept. */
-const PACKS=['polity_notes_1.json','polity_recall_1.json','polity_recall_2.json','polity_recall_3.json','polity_recall_4.json','polity_recall_5.json','polity_recall_6.json','polity_recall_7.json','polity_recall_8.json','polity_recall_9.json','polity_recall_10.json','polity_recall_11.json','economy_1.json','economy_2.json','economy_recall_1.json'];
+const PACKS=['polity_notes_1.json','polity_recall_1.json','polity_recall_2.json','polity_recall_3.json','polity_recall_4.json','polity_recall_5.json','polity_recall_6.json','polity_recall_7.json','polity_recall_8.json','polity_recall_9.json','polity_recall_10.json','polity_recall_11.json','economy_1.json','economy_2.json','economy_recall_1.json','economy_recall_2.json'];
 async function applyPacks(target){
   target.packs=target.packs||[]; let added=0;
   for(const file of PACKS){
