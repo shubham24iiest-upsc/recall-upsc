@@ -1,0 +1,217 @@
+{
+ "pack": "economy-recall-1",
+ "deck": "economy",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "front": "<p>For the demand for <strong>coffee</strong>, say whether each event causes a <strong>movement along</strong> or a <strong>shift</strong> of the demand curve, and in which direction:</p><ol><li>Price of coffee falls</li><li>Price of tea (substitute) rises</li><li>Consumer incomes rise (coffee is a normal good)</li><li>Price of sugar (complement) rises</li><li>People expect coffee prices to rise next month</li></ol>",
+   "back": "<table><tr><td><strong>Event</strong></td><td><strong>Effect on coffee demand</strong></td></tr><tr><td>Coffee price falls</td><td><strong>Movement</strong> down the curve (extension)</td></tr><tr><td>Tea price rises</td><td><strong>Shift right</strong> – substitutes move together</td></tr><tr><td>Income rises</td><td><strong>Shift right</strong> – normal good</td></tr><tr><td>Sugar price rises</td><td><strong>Shift left</strong> – complements move opposite</td></tr><tr><td>Expected price rise</td><td><strong>Shift right</strong> – people buy now</td></tr></table>",
+   "tags": [
+    "Microeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-2"
+  },
+  {
+   "front": "<p>“All Giffen goods are inferior goods, but not all inferior goods are Giffen goods.” Explain. How is a Veblen good different?</p>",
+   "back": "<ul><li><strong>Inferior good</strong>: demand falls when income rises – but it usually still obeys the law of demand, because the <strong>substitution effect</strong> of a price rise outweighs the income effect.</li><li><strong>Giffen good</strong>: an inferior necessity taking a <strong>large share of a poor household's budget</strong>. When its price rises, the household becomes poorer, can no longer afford better food, and buys <strong>more</strong> of it – the <strong>income effect outweighs the substitution effect</strong>.</li><li>So every Giffen good is inferior, but most inferior goods (small budget share) are not Giffen.</li><li><strong>Veblen good</strong>: a luxury bought <strong>because</strong> it is expensive (status, prestige). The exception comes from psychology, not from the income effect.</li></ul>",
+   "tags": [
+    "Microeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-3"
+  },
+  {
+   "front": "<p>What happens in a market when the government fixes: (a) a <strong>price ceiling below</strong> the equilibrium price, (b) a <strong>price ceiling above</strong> it, (c) a <strong>price floor above</strong> it? Link (c) to MSP.</p>",
+   "back": "<ol><li><strong>Ceiling below equilibrium</strong>: quantity demanded &gt; quantity supplied → <strong>shortage</strong>, queues, black markets; often needs <strong>rationing</strong> (PDS). Example: rent control.</li><li><strong>Ceiling above equilibrium</strong>: <strong>no effect</strong> – the market price is already lower, so the ceiling does not bind.</li><li><strong>Floor above equilibrium</strong>: quantity supplied &gt; quantity demanded → <strong>surplus</strong>. With <strong>MSP</strong>, the government must <strong>procure</strong> the surplus (FCI) and hold <strong>buffer stocks</strong>, otherwise the floor cannot hold.</li></ol>",
+   "tags": [
+    "Microeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-6"
+  },
+  {
+   "front": "<p>Identify the <strong>market structure</strong> and its key feature:</p><ol><li>Thousands of farmers selling identical wheat in a mandi</li><li>Indian Railways in passenger rail transport</li><li>Three or four telecom companies that watch and match each other's tariffs</li><li>Hundreds of restaurants in a city, each with a different menu and ambience</li></ol>",
+   "back": "<ol><li><strong>Perfect competition</strong> – homogeneous product, many sellers, no single seller controls price (price taker).</li><li><strong>Monopoly</strong> – single seller, no close substitute, high entry barriers.</li><li><strong>Oligopoly</strong> – few sellers, <strong>interdependence</strong>: each firm's pricing depends on rivals'. Risk of cartel-like behaviour.</li><li><strong>Monopolistic competition</strong> – many sellers, <strong>differentiated</strong> products, low entry barriers, some price control.</li></ol>",
+   "tags": [
+    "Microeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-7"
+  },
+  {
+   "front": "<p>Three students discuss demand and supply:</p><p>‘X’: When consumer income rises, demand for an inferior good falls.</p><p>‘Y’: If the price of printers rises, demand for ink cartridges rises.</p><p>‘Z’: A rise in the price of raw materials shifts the supply curve to the left.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only X and Z are correct<br>(c) Only Y and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only X and Z are correct</strong></h3><ul><li>X ✓ – definition of an inferior good.</li><li>Y ✗ – printers and cartridges are <strong>complements</strong>: costlier printers → fewer printers bought → <strong>lower</strong> demand for cartridges.</li><li>Z ✓ – higher input cost raises the cost of production, so less is supplied at every price.</li></ul>",
+   "tags": [
+    "Microeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-9"
+  },
+  {
+   "front": "<p>The government raises spending on infrastructure. What happens to <strong>output, employment and prices</strong> if the economy is (a) in a recession with idle capacity, (b) already at full employment?</p>",
+   "back": "<table><tr><td><strong></strong></td><td><strong>(a) Recession, idle capacity</strong></td><td><strong>(b) Full employment</strong></td></tr><tr><td>Output</td><td><strong>Rises</strong> (multiplier)</td><td>Little or no rise</td></tr><tr><td>Employment</td><td><strong>Rises</strong></td><td>Little change</td></tr><tr><td>Prices</td><td>Largely stable (Keynesian fixed-price)</td><td><strong>Rise</strong> – inflationary gap</td></tr></table><p>The effect of higher aggregate demand depends on <strong>spare capacity</strong>. That is why fiscal stimulus suits recessions (PYQ 2021: raise public spending in a recession).</p>",
+   "tags": [
+    "Macroeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-15"
+  },
+  {
+   "front": "<p>Consider the following statements:</p><p>I. Imports are deducted while calculating aggregate demand for domestic output.</p><p>II. Imports are already included within consumption, investment and government expenditure.</p><p>III. Imports are produced outside the domestic economy.</p><p>Which of the following relationships among the above statements is/are correct?</p><p>1. Statements II and III together explain Statement I.</p><p>2. Statement III contradicts Statement II.</p><p>3. Statement I implies that imports reduce a country's welfare.</p><p>Select the answer using the code given below:</p><p>(a) 1 only<br>(b) 1 and 3<br>(c) 2 and 3<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(a) 1 only</strong></h3><ul><li>1 ✓ – imports sit inside C, I and G but are not domestic output, so they are subtracted to avoid counting foreign production.</li><li>2 ✗ – both can be true together: spending on imports is part of C/I/G, and the goods are made abroad.</li><li>3 ✗ – subtraction is an accounting adjustment, not a judgement on welfare; imports can raise welfare.</li></ul>",
+   "tags": [
+    "Macroeconomics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-18"
+  },
+  {
+   "front": "<p><strong>Part of India's GDP or not?</strong></p><ol><li>A Japanese-owned car plant operating as a resident enterprise in India</li><li>Services of the Indian Embassy in Washington</li><li>Services of the US Embassy in New Delhi</li><li>An Indian-owned factory resident in Germany</li><li>International flights of an Indian resident airline</li><li>Core activities of a UN office in India</li></ol>",
+   "back": "<ol><li><strong>Included</strong> – domestic territory, ownership irrelevant.</li><li><strong>Included</strong> – embassies are territorial enclaves of India.</li><li><strong>Excluded</strong> – enclave of the USA.</li><li><strong>Excluded</strong> from GDP (only income accruing to Indian residents enters GNI).</li><li><strong>Included</strong> – attributed to the economy of the resident operator.</li><li><strong>Excluded</strong> – extraterritorial enclave of an international organisation.</li></ol><p>GDP follows <strong>territory</strong>; GNP/GNI follows <strong>residence</strong>.</p>",
+   "tags": [
+    "National Income Accounting"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-20"
+  },
+  {
+   "front": "<p>Differentiate <strong>base effect</strong> and <strong>base year</strong>. Why did India record very high growth in 2021–22?</p>",
+   "back": "<table><tr><td><strong></strong></td><td><strong>Base effect</strong></td><td><strong>Base year</strong></td></tr><tr><td>Meaning</td><td>Influence of the <strong>previous period's</strong> level on the current growth rate</td><td>Reference year for <strong>constant prices</strong> and weights</td></tr><tr><td>Changes</td><td>Every period</td><td>Only when the series is revised (now 2022–23 for GDP)</td></tr><tr><td>Affects</td><td>Growth and inflation rates</td><td>Level of real estimates</td></tr></table><p>2021–22 growth was boosted by a <strong>low base</strong> – output had contracted sharply in 2020–21 (COVID). A low base inflates the percentage, but the recovery itself was real.</p>",
+   "tags": [
+    "National Income Accounting"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-26"
+  },
+  {
+   "front": "<p>Why is India's GDP much larger in <strong>PPP</strong> terms than at <strong>market exchange rates</strong>? Which method does the World Bank use for income classification, and why?</p>",
+   "back": "<ul><li>Market exchange rates convert at currency-market prices and ignore that many goods and especially <strong>services are cheaper in India</strong>.</li><li>PPP converts using the cost of the same basket in each country, so a rupee buys more at home than its market rate suggests → India's GDP at PPP is several times larger than at market rates.</li><li>For <strong>income classification</strong> the World Bank uses <strong>GNI per capita by the Atlas method</strong>: market exchange rates averaged over <strong>three years</strong> and adjusted for relative inflation, to smooth out temporary currency swings.</li><li>PPP compares <strong>living standards/real output</strong>; market rates matter for <strong>international payments</strong>.</li></ul>",
+   "tags": [
+    "National Income Accounting"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-28"
+  },
+  {
+   "front": "<p>Three students discuss national income:</p><p>‘X’: GDP at market prices can be lower than GVA at basic prices.</p><p>‘Y’: If GDP growth falls from 8% to 6%, the size of GDP has fallen.</p><p>‘Z’: Transfer payments are included in personal income but not in GDP.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Z are correct<br>(b) Only X and Y are correct<br>(c) Only Y and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Only X and Z are correct</strong></h3><ul><li>X ✓ – if <strong>product subsidies exceed product taxes</strong>, net product taxes are negative.</li><li>Y ✗ – GDP still grew 6%; a falling growth rate is a <strong>slowdown</strong>, not a contraction.</li><li>Z ✓ – pensions and scholarships raise household income but pay for no current production.</li></ul>",
+   "tags": [
+    "National Income Accounting"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-29"
+  },
+  {
+   "front": "<p>Identify the <strong>type of unemployment</strong>:</p><ol><li>Five family members work a farm that needs only three</li><li>An engineer has resigned and is searching for a better job</li><li>Coal miners lose jobs as power shifts to solar and lack skills for new jobs</li><li>Construction workers sit idle during the monsoon</li><li>A factory lays off workers because demand collapses in a recession</li><li>A graduate refuses an available low-paid job and waits for a government post</li></ol>",
+   "back": "<ol><li><strong>Disguised</strong> – marginal productivity of the extra two is zero.</li><li><strong>Frictional</strong> – time lag in job search.</li><li><strong>Structural</strong> – skill mismatch from technological change.</li><li><strong>Seasonal</strong>.</li><li><strong>Cyclical / Keynesian</strong> – deficient aggregate demand.</li><li><strong>Voluntary</strong>.</li></ol><p>Natural rate = frictional + structural + seasonal + voluntary (cyclical = 0).</p>",
+   "tags": [
+    "Unemployment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-30"
+  },
+  {
+   "front": "<p>Can the <strong>unemployment rate fall</strong> even when <strong>no new jobs</strong> are created? Explain with the formulas for UR, LFPR and WPR.</p>",
+   "back": "<ul><li>UR = Unemployed ÷ <strong>Labour force</strong> × 100; LFPR = Labour force ÷ Population (15+); WPR = Employed ÷ Population (15+).</li><li>Yes. If discouraged job-seekers <strong>stop looking</strong>, they leave the labour force: unemployed fall → <strong>UR falls</strong>, but <strong>LFPR falls</strong> and <strong>WPR is unchanged</strong>.</li><li>So UR must be read with LFPR and WPR. A falling UR with a falling LFPR is not good news.</li></ul>",
+   "tags": [
+    "Unemployment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-31"
+  },
+  {
+   "front": "<p>“Full employment does not mean zero unemployment.” Explain, and say whether expansionary policy can keep unemployment <strong>below the natural rate</strong> permanently.</p>",
+   "back": "<ul><li>At full employment (potential GDP), <strong>cyclical</strong> unemployment is zero, but <strong>frictional, structural, seasonal and voluntary</strong> unemployment remain – this is the <strong>natural rate</strong>.</li><li>Pushing unemployment below it tightens labour markets → wages and prices rise faster (<strong>NAIRU</strong>).</li><li>In the long run (vertical Phillips curve) expectations adjust, so expansionary policy gives only <strong>higher inflation</strong>, not permanently lower unemployment.</li><li>To lower the natural rate itself: skilling, better job information, labour mobility.</li></ul>",
+   "tags": [
+    "Unemployment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-36"
+  },
+  {
+   "front": "<p>Why does India measure poverty using <strong>consumption expenditure</strong> rather than income? And why is the poverty line <strong>not</strong> used to pick individual beneficiaries?</p>",
+   "back": "<ul><li><strong>Consumption, not income</strong>: income is volatile (seasonal farm earnings, irregular work) and often <strong>under-reported</strong>; consumption is smoother and a better guide to actual living standards. Collected through the <strong>HCES</strong>.</li><li><strong>Not for beneficiaries</strong>: the poverty line gives a <strong>statistical estimate</strong> (how many poor, where, trend) from a sample. It cannot say which household is poor.</li><li>Beneficiaries are identified by administrative criteria – <strong>SECC</strong> data, automatic inclusion/exclusion and deprivation scores (Saxena, Hashim committees).</li></ul>",
+   "tags": [
+    "Poverty & Inequality"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-37"
+  },
+  {
+   "front": "<p>Why can two countries with the <strong>same Gini coefficient</strong> have very different inequality? What does the <strong>Palma ratio</strong> add?</p>",
+   "back": "<ul><li>Different Lorenz curves can enclose the <strong>same area</strong> – one may have a very poor bottom, another a very rich top – and give the same Gini.</li><li>Gini is most sensitive to changes in the <strong>middle</strong> of the distribution and less to the extremes; it cannot be added across sub-groups and can hide caste, gender and regional gaps.</li><li><strong>Palma ratio</strong> = income share of the <strong>top 10%</strong> ÷ share of the <strong>bottom 40%</strong>. It focuses on the extremes, where most change in inequality happens.</li></ul>",
+   "tags": [
+    "Poverty & Inequality"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-40"
+  },
+  {
+   "front": "<p>Consider the following statements:</p><p>I. Rapid GDP growth raises labour demand, wages and the fiscal space for welfare.</p><p>II. Growth reduces poverty faster when it is labour-intensive and broad-based.</p><p>III. The trickle-down approach assumes that the benefits of growth automatically reach the poor.</p><p>Which of the following relationships among the above statements is/are correct?</p><p>1. Statement II qualifies Statement I.</p><p>2. Statement III describes a policy approach that relies on Statement I alone.</p><p>3. Statement III proves that growth always reduces inequality.</p><p>Select the answer using the code given below:</p><p>(a) 1 only<br>(b) 2 and 3<br>(c) 1 and 2<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(c) 1 and 2</strong></h3><ul><li>1 ✓ – II says the poverty impact of growth <strong>depends</strong> on its pattern.</li><li>2 ✓ – trickle-down bets on growth alone to reach the poor.</li><li>3 ✗ – III is an assumption, not proof; trickle-down often failed, widening disparities, which led to targeted anti-poverty programmes.</li></ul>",
+   "tags": [
+    "Poverty & Inequality"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-43"
+  },
+  {
+   "front": "<p>Classify as <strong>demand-pull</strong> or <strong>cost-push</strong> inflation, and say what happens to output in each type:</p><ol><li>RBI cuts the repo rate and credit becomes cheap</li><li>Crude oil prices double</li><li>Government cuts income tax and households spend more</li><li>An El Niño year causes crop failure</li><li>The rupee depreciates sharply, raising import costs</li><li>Workers win a big wage hike and firms raise prices</li></ol>",
+   "back": "<ul><li><strong>Demand-pull</strong>: 1, 3 – AD shifts right; <strong>output and prices both rise</strong>.</li><li><strong>Cost-push / supply-side</strong>: 2, 4, 5 (imported inflation), 6 (wage-price spiral) – AS shifts left; <strong>output falls while prices rise</strong>.</li><li>This is why monetary tightening fits demand-pull better than supply shocks.</li></ul>",
+   "tags": [
+    "Inflation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-44"
+  },
+  {
+   "front": "<p>CPI was <strong>100</strong> in December last year, <strong>105</strong> in November this year and <strong>106</strong> in December this year. Find YoY and MoM inflation for December. What would a <strong>high base</strong> do to YoY inflation?</p>",
+   "back": "<ul><li><strong>YoY</strong> = (106 − 100)/100 = <strong>6%</strong> – compares with the same month last year; removes seasonality; the headline measure.</li><li><strong>MoM</strong> = (106 − 105)/105 ≈ <strong>0.95%</strong> – current <strong>momentum</strong>.</li><li><strong>Base effect</strong>: if last December's index was unusually <strong>high</strong> (say a vegetable price spike), YoY inflation looks <strong>low</strong> now even if momentum is strong; an unusually low base makes YoY look high.</li></ul>",
+   "tags": [
+    "Inflation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-46"
+  },
+  {
+   "front": "<p>Identify the type of inflation:</p><ol><li>Tomato and onion prices triple while most other prices are stable</li><li>A biscuit pack shrinks from 100 g to 85 g at the same price</li><li>Prices rise while growth stalls and unemployment rises</li><li>Persistent food inflation due to weak cold chains and fragmented markets</li><li>Monthly inflation exceeds 50%</li></ol>",
+   "back": "<ol><li><strong>Skewflation</strong></li><li><strong>Shrinkflation</strong> (hidden inflation)</li><li><strong>Stagflation</strong></li><li><strong>Structural inflation</strong> – supply rigidities, not excess money</li><li><strong>Hyperinflation</strong> (Cagan's definition) – e.g. Zimbabwe 2008</li></ol>",
+   "tags": [
+    "Inflation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-48"
+  },
+  {
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> Raising interest rates is less effective in controlling food inflation caused by a failed monsoon than inflation caused by excess demand.</p><p><strong>Statement-II:</strong> Monetary policy works mainly by moderating aggregate demand, whereas a monsoon failure reduces supply.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct and Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I</strong></h3><p>Higher rates cool spending, but they cannot grow more vegetables. A supply shock needs supply-side measures (buffer stocks, imports, logistics). Monetary policy may still act to stop the shock spreading into <strong>inflation expectations</strong>.</p>",
+   "tags": [
+    "Inflation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "econ1-50"
+  }
+ ]
+}
