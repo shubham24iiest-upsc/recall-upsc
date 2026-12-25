@@ -1,0 +1,227 @@
+{
+ "pack": "economy-recall-8",
+ "deck": "economy",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "tags": [
+    "Budget & Fiscal Policy"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-1",
+   "front": "<p>Is each of these <strong>charged</strong> on the Consolidated Fund of India or <strong>voted</strong> by the Lok Sabha?</p><ul><li>Salary of the Comptroller and Auditor General</li><li>Interest on government debt</li><li>Salary of a Union Minister</li><li>Salaries of Supreme Court judges</li><li>Funds for a rural employment scheme</li></ul>",
+   "back": "<table><tr><td><strong>Item</strong></td><td><strong>Charged or voted</strong></td></tr><tr><td>Comptroller and Auditor General's salary</td><td><strong>Charged</strong></td></tr><tr><td>Interest on government debt</td><td><strong>Charged</strong></td></tr><tr><td>Union Minister's salary</td><td><strong>Voted</strong></td></tr><tr><td>Supreme Court judges' salaries</td><td><strong>Charged</strong></td></tr><tr><td>Rural employment scheme</td><td><strong>Voted</strong></td></tr></table><p>Charged expenditure can be discussed in Parliament but is not put to vote. This protects the independence of bodies like the judiciary and the Comptroller and Auditor General.</p>"
+  },
+  {
+   "tags": [
+    "Budget & Fiscal Policy"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-2",
+   "front": "<p>Which government fund does each go into or come out of? Which one needs a law passed by Parliament before money can be withdrawn?</p><ul><li>Income tax collected by the Centre</li><li>Money borrowed by selling government securities</li><li>Provident Fund deposits of government employees</li><li>Small savings collected through post offices</li><li>Urgent spending on a sudden disaster before Parliament can approve it</li></ul>",
+   "back": "<table><tr><td><strong>Item</strong></td><td><strong>Fund</strong></td></tr><tr><td>Income tax</td><td><strong>Consolidated Fund of India</strong></td></tr><tr><td>Government borrowing</td><td><strong>Consolidated Fund of India</strong></td></tr><tr><td>Provident Fund deposits</td><td><strong>Public Account of India</strong></td></tr><tr><td>Small savings</td><td><strong>Public Account of India</strong></td></tr><tr><td>Sudden disaster spending</td><td><strong>Contingency Fund of India</strong> (Article 267), placed at the disposal of the President</td></tr></table><p>Only the <strong>Consolidated Fund</strong> needs an Appropriation Act. In the Public Account, the government only holds people's money as a banker or trustee, so no separate appropriation is needed.</p>"
+  },
+  {
+   "tags": [
+    "Budget & Fiscal Policy"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-3",
+   "front": "<p>An MP wants to oppose a ministry's Demand for Grants. Which <strong>cut motion</strong> fits each aim?</p><ul><li>She disapproves of the whole policy behind the demand.</li><li>She wants the ministry to spend a specific smaller amount and save money.</li><li>She wants to raise one specific grievance about the ministry's work.</li></ul>",
+   "back": "<table><tr><td><strong>Aim</strong></td><td><strong>Cut motion</strong></td><td><strong>Cut asked for</strong></td></tr><tr><td>Disapprove the policy</td><td><strong>Policy cut</strong></td><td>Reduce the demand to ₹1</td></tr><tr><td>Save money</td><td><strong>Economy cut</strong></td><td>Reduce by a specific amount</td></tr><tr><td>Raise a grievance</td><td><strong>Token cut</strong></td><td>Reduce by ₹100</td></tr></table><p>Cut motions are moved only in the Lok Sabha and cannot relate to charged expenditure.</p>"
+  },
+  {
+   "tags": [
+    "Budget & Fiscal Policy"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-5",
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> In the basic Keynesian model, an increase in government spending raises national income more than a tax cut of the same size.</p><p><strong>Statement-II:</strong> Part of the extra income from a tax cut is saved, while government spending adds directly to demand.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I</strong></h3><ul><li>Both statements are correct.</li><li>₹100 of government spending enters demand in full in the first round. A ₹100 tax cut raises disposable income by ₹100, but if people save 20%, only ₹80 is spent in the first round.</li><li>So the expenditure multiplier is larger than the tax multiplier. Statement-II explains Statement-I.</li></ul>"
+  },
+  {
+   "tags": [
+    "Public Finance & Taxation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-8",
+   "front": "<p>For each tax, who bears the <strong>impact</strong> (pays it to the government) and who bears the <strong>incidence</strong> (final burden)?</p><ul><li>Income tax on a salaried employee.</li><li>GST that a shopkeeper pays to the government and adds to the bill.</li><li>A new tax on cigarettes, which smokers keep buying even when prices rise.</li></ul>",
+   "back": "<table><tr><td><strong>Tax</strong></td><td><strong>Impact</strong></td><td><strong>Incidence</strong></td></tr><tr><td>Income tax</td><td>Employee</td><td>Employee. Impact and incidence fall on the same person, so it is a <strong>direct tax</strong></td></tr><tr><td>GST</td><td>Shopkeeper</td><td>Customer. The burden is shifted forward, so it is an <strong>indirect tax</strong></td></tr><tr><td>Cigarette tax</td><td>Seller</td><td>Mostly the smoker. When demand is <strong>inelastic</strong>, sellers can pass most of the tax to buyers</td></tr></table>"
+  },
+  {
+   "tags": [
+    "Public Finance & Taxation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-10",
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> States do not get a share of the money the Centre collects through cesses and surcharges.</p><p><strong>Statement-II:</strong> Cesses and surcharges are excluded from the divisible pool of Union taxes.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I</strong></h3><ul><li>Both statements are correct.</li><li>The Finance Commission divides only the divisible pool between the Centre and the States. Cesses and surcharges stay outside it.</li><li>So a rising share of cesses and surcharges in Union tax revenue reduces what States get. Statement-II explains Statement-I.</li></ul>"
+  },
+  {
+   "tags": [
+    "Public Finance & Taxation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-12",
+   "front": "<p>A public sector body, such as the Food Corporation of India, borrows money to pay for a government scheme. The Centre later repays the loan from its own Budget. But because the loan is in the body's name, it does not show up in the Centre's fiscal deficit for that year.</p><p><strong>What is being described?</strong></p>",
+   "back": "<p><strong>Off-budget borrowing</strong></p><ul><li>It makes the fiscal deficit look smaller than the true borrowing.</li><li>Since 2020–21, the Centre has moved food subsidy funding back into the Budget and discloses its extra-budgetary resources in the Budget documents.</li><li>Such borrowing is still a liability that future Budgets must repay.</li></ul>"
+  },
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-15",
+   "front": "<p>The rupee <strong>depreciates</strong> from ₹83 to ₹88 per US dollar. Who gains and who loses?</p><ul><li>An Indian software exporter paid in dollars.</li><li>An Indian oil company importing crude.</li><li>A family paying fees for a child studying in the US.</li><li>A foreign tourist visiting India.</li><li>An Indian company repaying a dollar loan.</li></ul>",
+   "back": "<table><tr><td><strong>Person</strong></td><td><strong>Effect</strong></td></tr><tr><td>Software exporter</td><td><strong>Gains</strong>: each dollar earned now brings more rupees</td></tr><tr><td>Oil importer</td><td><strong>Loses</strong>: each barrel costs more in rupees</td></tr><tr><td>Family paying US fees</td><td><strong>Loses</strong></td></tr><tr><td>Foreign tourist</td><td><strong>Gains</strong>: India becomes cheaper</td></tr><tr><td>Company with a dollar loan</td><td><strong>Loses</strong>: repayment costs more in rupees</td></tr></table>"
+  },
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-19",
+   "front": "<p>Consider the following statements about the <strong>J-curve effect</strong>:</p><p>1. Right after a country's currency depreciates, its trade balance gets worse.</p><p>2. This happens because import and export volumes take time to adjust, while import prices in domestic currency rise at once.</p><p>3. After some months, export volumes rise and import volumes fall, so the trade balance improves.</p><p>4. The J-curve effect means that a depreciation can never improve the trade balance.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 3 only<br>(c) 2 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 3 only</strong></h3><ul><li>Statement 1 is correct. Old contracts are fixed, so the country pays more for the same imports.</li><li>Statement 2 is correct. Prices change at once but quantities respond with a lag.</li><li>Statement 3 is correct. Over time cheaper exports and dearer imports change demand, and the trade balance improves.</li><li>Statement 4 is wrong. The trade balance first falls and then rises above where it started. Plotted against time, it looks like the letter J.</li></ul>"
+  },
+  {
+   "tags": [
+    "International Trade"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-21",
+   "front": "<p>Which <strong>trade remedy</strong> fits each case?</p><ul><li>A foreign firm sells steel in India below the price it charges at home.</li><li>A foreign government gives its solar panel makers a subsidy, and their cheap panels hurt Indian makers.</li><li>Imports of a product suddenly surge and seriously hurt Indian producers, though no unfair trade is involved.</li></ul>",
+   "back": "<table><tr><td><strong>Case</strong></td><td><strong>Remedy</strong></td></tr><tr><td>Selling below home price</td><td><strong>Anti-dumping duty</strong></td></tr><tr><td>Foreign subsidy</td><td><strong>Countervailing duty</strong></td></tr><tr><td>Sudden surge, no unfair trade</td><td><strong>Safeguard duty</strong> (temporary)</td></tr></table><p>In India, the Directorate General of Trade Remedies investigates these cases, and the Finance Ministry imposes the duty.</p>"
+  },
+  {
+   "tags": [
+    "International Trade"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-23",
+   "front": "<p>Under the WTO (World Trade Organization) Agreement on Agriculture, which <strong>box</strong> does each subsidy fall in?</p><ul><li>Buying wheat from farmers at the Minimum Support Price.</li><li>A fixed cash payment to farmers that does not depend on what or how much they grow.</li><li>Payments tied to a programme that limits how much farmers produce.</li></ul>",
+   "back": "<table><tr><td><strong>Subsidy</strong></td><td><strong>Box</strong></td><td><strong>Limit</strong></td></tr><tr><td>Price support (MSP)</td><td><strong>Amber Box</strong></td><td>Trade-distorting, limited to 10% of production value for developing countries (de minimis)</td></tr><tr><td>Fixed payment not linked to output</td><td><strong>Green Box</strong></td><td>Minimal distortion, no limit</td></tr><tr><td>Payments under production limits</td><td><strong>Blue Box</strong></td><td>No limit, under conditions</td></tr></table>"
+  },
+  {
+   "tags": [
+    "International Trade"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-25",
+   "front": "<p>Two students are discussing the <strong>WTO (World Trade Organization) Peace Clause</strong>.</p><p><strong>Student A:</strong> The Peace Clause stops other countries from challenging India at the WTO when its rice procurement at Minimum Support Price crosses the 10% subsidy limit. So if India starts a new procurement programme for pulses tomorrow, that will be protected too.</p><p><strong>Student B:</strong> I agree it protects India's rice programme when the limit is crossed. But it covers only food stockholding programmes that already existed when it was agreed in 2013, and only if India meets its notification conditions. A new programme for pulses would not be protected.</p><p>Who is right?</p><p>(a) Only Student A<br>(b) Only Student B<br>(c) Both A and B<br>(d) Neither A nor B</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only Student B</strong></h3><ul><li>Both students agree on the basic idea: the Peace Clause shields a developing country's public stockholding for food security from legal challenge.</li><li>They differ on one point: whether new programmes are covered. They are not. Only programmes existing at the time of the Bali Ministerial Conference (2013) are covered, so Student A is wrong.</li><li>India was the first country to invoke it, in 2020, for rice support in the marketing year 2018–19.</li></ul>"
+  },
+  {
+   "tags": [
+    "Bretton Woods & Foreign Investment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-27",
+   "front": "<p>Which <strong>World Bank Group</strong> institution fits each role?</p><ul><li>Loans to governments of middle-income countries.</li><li>Interest-free or very low-interest loans and grants to the poorest countries.</li><li>Investment in private companies in developing countries.</li><li>Insurance for foreign investors against war or expropriation.</li><li>Settling disputes between foreign investors and governments.</li></ul>",
+   "back": "<table><tr><td><strong>Role</strong></td><td><strong>Institution</strong></td></tr><tr><td>Loans to governments of middle-income countries.</td><td><strong>IBRD</strong> (International Bank for Reconstruction and Development)</td></tr><tr><td>Interest-free or very low-interest loans and grants to the poorest countries.</td><td><strong>IDA</strong> (International Development Association)</td></tr><tr><td>Investment in private companies in developing countries.</td><td><strong>IFC</strong> (International Finance Corporation)</td></tr><tr><td>Insurance for foreign investors against war or expropriation.</td><td><strong>MIGA</strong> (Multilateral Investment Guarantee Agency)</td></tr><tr><td>Settling disputes between foreign investors and governments.</td><td><strong>ICSID</strong> (International Centre for Settlement of Investment Disputes). India is not a member</td></tr></table>"
+  },
+  {
+   "tags": [
+    "Bretton Woods & Foreign Investment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-29",
+   "front": "<p>The value of the IMF's (International Monetary Fund) <strong>Special Drawing Rights</strong> is set by a basket of five currencies. Arrange them in <strong>decreasing order</strong> of their weight in the basket:</p><p>1. US dollar<br>2. Euro<br>3. Japanese yen<br>4. Chinese renminbi<br>5. British pound</p><p>Select the correct answer using the code given below:</p><p>(a) 1-2-3-4-5<br>(b) 1-2-4-3-5<br>(c) 1-3-2-4-5<br>(d) 1-2-4-5-3</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1-2-4-3-5</strong></h3><table><tr><td><strong>Currency</strong></td><td><strong>Weight (2022 review)</strong></td></tr><tr><td>US dollar</td><td>43.38%</td></tr><tr><td>Euro</td><td>29.31%</td></tr><tr><td>Chinese renminbi</td><td>12.28%</td></tr><tr><td>Japanese yen</td><td>7.59%</td></tr><tr><td>British pound</td><td>7.44%</td></tr></table><ul><li>The renminbi joined the basket in October 2016 and is now third, ahead of the yen and the pound.</li><li>The IMF reviews the basket every five years. These weights apply from 1 August 2022.</li><li>SDR is not a currency. It is a reserve asset created by the IMF in 1969.</li></ul>"
+  },
+  {
+   "tags": [
+    "Bretton Woods & Foreign Investment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-30",
+   "front": "<p>Is each investment <strong>FDI</strong> or <strong>FPI</strong> under India's rules?</p><ul><li>A foreign fund buys 12% of a listed Indian company.</li><li>A foreign fund buys 6% of a listed Indian company.</li><li>The fund that bought 12% later sells part of it, and its stake falls to 8%.</li><li>A foreign company builds a new factory in India from scratch.</li><li>A foreign company buys an existing Indian plant.</li></ul>",
+   "back": "<ul><li>12% of a listed company: <strong>FDI</strong>. The line is 10% of post-issue paid-up equity.</li><li>6%: <strong>FPI</strong> (Foreign Portfolio Investment).</li><li>Falls from 12% to 8%: <strong>still FDI</strong>. Once FDI, it stays FDI.</li><li>New factory: <strong>Greenfield FDI</strong>. It creates new capacity.</li><li>Buying an existing plant: <strong>Brownfield FDI</strong>.</li></ul>"
+  },
+  {
+   "tags": [
+    "Bretton Woods & Foreign Investment"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-31",
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> A company from China needs government approval to invest in India even in a sector where FDI is otherwise under the automatic route.</p><p><strong>Statement-II:</strong> FDI from countries that share a land border with India must come through the government route.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I</strong></h3><ul><li>Both statements are correct.</li><li>This rule (Press Note 3 of 2020) was brought in to stop opportunistic takeovers of Indian companies during the COVID-19 period.</li><li>It also covers cases where the ultimate owner of the investment is from such a country. Statement-II explains Statement-I.</li></ul>"
+  },
+  {
+   "tags": [
+    "Industry & Services"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-33",
+   "front": "<p>Classify each enterprise as micro, small or medium.</p><ul><li>Investment ₹2 crore, turnover ₹8 crore.</li><li>Investment ₹2 crore, turnover ₹12 crore.</li><li>Investment ₹20 crore, turnover ₹150 crore, of which ₹80 crore is from exports.</li></ul>",
+   "back": "<table><tr><td><strong>Category</strong></td><td><strong>Investment up to</strong></td><td><strong>Turnover up to</strong></td></tr><tr><td>Micro</td><td>₹2.5 crore</td><td>₹10 crore</td></tr><tr><td>Small</td><td>₹25 crore</td><td>₹100 crore</td></tr><tr><td>Medium</td><td>₹125 crore</td><td>₹500 crore</td></tr></table><ul><li>₹2 crore and ₹8 crore: <strong>Micro</strong>.</li><li>₹2 crore and ₹12 crore: <strong>Small</strong>. Crossing either limit moves it up.</li><li>₹20 crore and ₹150 crore with ₹80 crore exports: <strong>Small</strong>. Exports are left out, so turnover counted is ₹70 crore.</li><li>The same limits apply to manufacturing and services. Registration is on the Udyam portal.</li><li>Leaving exports out of turnover will encourage MSMEs to export more and more without fearing to lose the benefits of an MSME unit. This is expected to add greatly to exports from the country, leading to more growth, economic activity and creation of jobs.</li></ul>"
+  },
+  {
+   "tags": [
+    "Industry & Services"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-35",
+   "front": "<p>Does each company have to spend on <strong>Corporate Social Responsibility</strong> under the Companies Act, 2013?</p><ul><li>Company A: net worth ₹300 crore, turnover ₹600 crore, net profit ₹8 crore.</li><li>Company B: net worth ₹400 crore, turnover ₹900 crore, net profit ₹3 crore.</li><li>Company C: a private limited company set up 6 years ago and recognised as a startup by DPIIT (Department for Promotion of Industry and Internal Trade). Its turnover is ₹150 crore and net profit ₹7 crore. Does it have to spend on CSR? Is it still a startup?</li></ul>",
+   "back": "<ul><li>The CSR rule applies if a company has any one of these: net worth of ₹500 crore or more, turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more.</li><li>Company A: <strong>Yes</strong>. Its net profit is above ₹5 crore.</li><li>Company B: <strong>No</strong>. It meets none of the three tests.</li><li>Company C, CSR: <strong>Yes</strong>. Startup status gives no exemption, and its net profit is above ₹5 crore.</li><li>Company C, startup: <strong>Yes</strong>. A startup can be up to 10 years old with turnover up to ₹200 crore in every year since it was set up. DPIIT raised this limit from ₹100 crore in February 2026.</li><li>A recognised Deep Tech startup gets up to 20 years and ₹300 crore.</li><li>A company under the CSR rule must spend at least 2% of its average net profit of the last three years on activities in Schedule VII (Section 135).</li></ul>"
+  },
+  {
+   "tags": [
+    "Industry & Services"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-36",
+   "front": "<p>Can each e-commerce business in India take <strong>FDI</strong>?</p><ul><li>A platform where many independent sellers list and sell their goods to buyers.</li><li>A company that buys goods, holds them in its own warehouse and sells them directly to customers.</li><li>Which of the two rules exists to protect small traders?</li></ul>",
+   "back": "<ul><li>Marketplace model: <strong>Yes</strong>, 100% FDI under the automatic route, subject to conditions.</li><li>Inventory model: <strong>No</strong> FDI in business-to-consumer sales.</li><li>The ban on FDI in the inventory model stops foreign-funded companies from owning stock and selling at deep discounts, which would hurt small retailers.</li><li>Marketplace entities with FDI also cannot control the inventory of the sellers on their platform.</li></ul>"
+  },
+  {
+   "tags": [
+    "Planning & Infrastructure"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-45",
+   "front": "<p>This plan model gave top priority to heavy industries that make capital goods, such as steel and machines. It assumed that building this base first would raise long-run growth, while small and cottage industries would supply consumer goods and jobs. It shaped India's Second Five-Year Plan.</p><p><strong>What is being described?</strong></p>",
+   "back": "<p><strong>Mahalanobis model</strong></p><ul><li>Second Plan: 1956 to 1961.</li><li>The First Plan (1951 to 1956) was based on the <strong>Harrod-Domar model</strong> and focused on agriculture.</li><li>The emphasis on heavy industry led to large public sector units like the Bhilai, Durgapur and Rourkela steel plants.</li></ul>"
+  },
+  {
+   "tags": [
+    "Planning & Infrastructure"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-46",
+   "front": "<p>Three students compare the Planning Commission and NITI Aayog:</p><p>‘X’: Like the Planning Commission, NITI Aayog allocates funds to States.</p><p>‘Y’: Both were set up by an executive resolution, not by the Constitution or an Act.</p><p>‘Z’: NITI Aayog's Governing Council includes all Chief Ministers and Lieutenant Governors of Union Territories with legislatures.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only Y and Z are correct</strong></h3><ul><li>X is wrong. NITI Aayog is an <strong>advisory think tank</strong> with no power to allocate funds. Fund transfers now go through the Finance Ministry and the Finance Commission.</li><li>Y is right. The Planning Commission (1950) and NITI Aayog (2015) are both executive bodies.</li><li>Z is right. The Prime Minister chairs NITI Aayog. Its approach is cooperative federalism, working from the bottom up.</li></ul>"
+  },
+  {
+   "tags": [
+    "Planning & Infrastructure"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set5-48",
+   "front": "<p>Consider the following statements:</p><p>I. In 1990–91, India's foreign exchange reserves fell to barely enough for about two weeks of imports.</p><p>II. India pledged gold with the Bank of England and the Bank of Japan to raise loans.</p><p>III. The 1991 reforms included devaluing the rupee and ending most industrial licensing.</p><p>Which of the following relationships among the above statements is/are correct?</p><p>1. Statement II was a response to the situation in Statement I.</p><p>2. Statement III was a response to the crisis in Statement I.</p><p>3. Statement I was caused mainly by a fall in software exports.</p><p>Select the answer using the code given below:</p><p>(a) 1 only<br>(b) 1 and 2 only<br>(c) 2 and 3 only<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1 and 2 only</strong></h3><ul><li>Relation 1 is correct. The gold pledge raised emergency money to avoid default.</li><li>Relation 2 is correct. The crisis led to the New Economic Policy of 1991: liberalisation, privatisation and globalisation.</li><li>Relation 3 is wrong. The main causes were a high fiscal deficit, a large current account deficit, the Gulf War oil price shock, falling remittances and loss of investor confidence. Software exports were tiny then.</li></ul>"
+  }
+ ]
+}
