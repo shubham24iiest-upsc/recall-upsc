@@ -875,6 +875,9 @@ function cardKey(c){ let t=plain(c.front).replace(/\s+/g,' ').trim().toLowerCase
   return (c.deckId+':'+(4294967296*(2097151&h2)+(h1>>>0)).toString(36)); }
 /* the 5 sample Economy cards are replaced by the real deck (economy_1.json, 10 Dec 2026) */
 const DEMO_ECON=["What is the repo rate?", "Who chairs the Monetary Policy Committee, and how many members does it have?", "How is fiscal deficit calculated?", "What does the GDP deflator measure?", "What is the Cash Reserve Ratio (CRR)?"];
+/* 25 Dec 2026: cards withdrawn after review (matched by text in the question) */
+const REMOVED_CARDS=[['economy',"A company is registered in Singapore. Its board meetings are held in Singapore"]];
+function dropRemoved(target){ const n=target.cards.length; target.cards=target.cards.filter(c=>!REMOVED_CARDS.some(([d,t])=>c.deckId===d&&(c.front||'').includes(t))); return n-target.cards.length; }
 function dropDemoEcon(target){ const n=target.cards.length; target.cards=target.cards.filter(c=>!(c.deckId==='economy'&&DEMO_ECON.includes(c.front))); return n-target.cards.length; }
 function applyMoves(target){ let n=0; target.cards.forEach(c=>{ if(c.moved&&MOVES_2027[cardKey(c)]!==undefined){ delete c.moved; delete c.prevTags; n++; } if(c.batch)return; const t=MOVES_2027[cardKey(c)]; if(t!==undefined){c.batch='PNP 2027'; if(t&&!(c.tags||[]).includes(t))c.tags=[t]; n++;} }); return n; }
 function moveBtn(c,cls){
@@ -1072,7 +1075,7 @@ $('#resetBtn').onclick=async(e)=>{const b=e.currentTarget; if(!b.dataset.arm){b.
     if(db&&base&&db.updatedAt&&db.updatedAt!==base.updatedAt&&remote.updatedAt!==base.updatedAt){
       db=mergeStates(base.db,db,remote.db); setBase(JSON.stringify(remote)); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} }   // both sides changed
     else if(chooseState(db,remote).use==='remote'){ db=remote.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} setBase(JSON.stringify(remote)); SYNC.at=db.updatedAt; } }
-  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(dropDemoEcon(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(applyTagRenames(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
+  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(dropDemoEcon(db))save(); if(dropRemoved(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(applyTagRenames(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
   if(SYNC.on){ if(SYNC.at!==db.updatedAt) pushState(); else setSync('saved'); setTimeout(checkLostStars,2500); } })();
 /* one-time check (5 Dec 2026): stars lost when a stale device overwrote newer progress */
 async function checkLostStars(){
