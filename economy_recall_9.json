@@ -40,8 +40,8 @@
    "batch": "PNP 2027",
    "stage": "",
    "draft_id": "set6-6",
-   "front": "<p>What happens to the <strong>fiscal deficit</strong> and the <strong>revenue deficit</strong> in each case?</p><ul><li>The government sells part of its stake in a public sector company for ₹50,000 crore.</li><li>The government raises an extra ₹1 lakh crore by selling bonds.</li><li>A higher excise duty on fuel brings in ₹20,000 crore more.</li></ul>",
-   "back": "<table><tr><td><strong>Case</strong></td><td><strong>Fiscal deficit</strong></td><td><strong>Revenue deficit</strong></td></tr><tr><td>Disinvestment</td><td><strong>Falls</strong></td><td>No change. It is a capital receipt</td></tr><tr><td>Selling bonds</td><td><strong>No change</strong></td><td>No change</td></tr><tr><td>Higher excise duty</td><td><strong>Falls</strong></td><td><strong>Falls</strong>. It is a revenue receipt</td></tr></table><p>Borrowing does not reduce the fiscal deficit. The fiscal deficit <strong>is</strong> the amount the government has to borrow, so borrowing more only finances it.</p>"
+   "front": "<p>What happens to the <strong>fiscal deficit</strong> and the <strong>revenue deficit</strong> in each case?</p><ul><li>The government sells part of its stake in a public sector company for ₹50,000 crore.</li><li>The government spends an extra ₹40,000 crore on building new highways.</li><li>A higher excise duty on fuel brings in ₹20,000 crore more.</li></ul>",
+   "back": "<table><tr><td><strong>Case</strong></td><td><strong>Fiscal deficit</strong></td><td><strong>Revenue deficit</strong></td></tr><tr><td>Disinvestment</td><td><strong>Falls</strong></td><td>No change. It is a capital receipt</td></tr><tr><td>Spending on highways</td><td><strong>Rises</strong></td><td>No change. It is capital expenditure</td></tr><tr><td>Higher excise duty</td><td><strong>Falls</strong></td><td><strong>Falls</strong>. It is a revenue receipt</td></tr></table><p>Only revenue items (taxes, salaries, subsidies, interest) touch the revenue deficit. Capital items (disinvestment, building assets) change only the fiscal deficit.</p>"
   }
  ]
 }
