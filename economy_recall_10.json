@@ -1,0 +1,47 @@
+{
+ "pack": "economy-recall-10",
+ "deck": "economy",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set7-1",
+   "front": "<p>A company is registered in Singapore. Its board meetings are held in Singapore, but every key decision is actually taken by its chief executive and directors sitting in Mumbai. Its turnover is ₹400 crore.</p><p><strong>(a)</strong> Is it a tax resident of India?<br><strong>(b)</strong> What changes if everything stays the same but its turnover is ₹40 crore?</p>",
+   "back": "<ul><li>(a) <strong>Yes</strong>. Its POEM (Place of Effective Management) is in India, because that is where key management and commercial decisions are, in substance, made. India can then tax its income from all over the world, like an Indian company.</li><li>(b) <strong>It is not treated as resident on this ground</strong>. Under the official guidelines, the POEM test is not applied to foreign companies with turnover of ₹50 crore or less.</li><li>The POEM rule was brought in to tax companies that are registered abroad but run from India. Since 1 April 2026 it is in Section 6 of the Income-tax Act, 2025.</li></ul>"
+  },
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set7-2",
+   "front": "<p>Two students are discussing <strong>POEM (Place of Effective Management)</strong>.</p><p><strong>Student A:</strong> A company registered abroad becomes a tax resident of India only if its board meetings are held in India. If the board meets in Dubai, it stays a foreign company for tax.</p><p><strong>Student B:</strong> Where the board meets is only one sign. What matters is where key management and commercial decisions are actually made. If the decisions are taken in India and the Dubai meeting only signs them, the company can still be resident in India.</p><p>Who is right?</p><p>(a) Only Student A<br>(b) Only Student B<br>(c) Both A and B<br>(d) Neither A nor B</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only Student B</strong></h3><ul><li>Both agree that POEM decides whether a foreign company is a tax resident of India.</li><li>They differ on form versus substance. The test looks at where decisions are made in reality, not where meetings are formally held. So Student A is wrong.</li><li>This stops companies from avoiding Indian tax by holding token board meetings abroad.</li></ul>"
+  },
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set7-4",
+   "front": "<p>Each case is a way multinational companies cut their tax. Which rule or tool is meant to stop it?</p><ul><li>An Indian subsidiary pays a very high royalty to a group company in a tax haven, so its Indian profit shrinks.</li><li>An investor routes money through a shell company in a treaty country only to get that country's tax treaty benefits.</li><li>A company is registered in a tax haven, but managers sitting in India take all its key decisions, so its profits escape Indian tax.</li><li>A deal has no business purpose except saving tax.</li></ul>",
+   "back": "<table><tr><td><strong>Case</strong></td><td><strong>Rule or tool</strong></td></tr><tr><td>High royalty to a group company</td><td><strong>Transfer pricing rules</strong>: the price must follow the arm's length principle, the price unrelated parties would charge</td></tr><tr><td>Shell company for treaty benefits</td><td><strong>Anti-treaty-shopping rules</strong> under BEPS, such as limiting treaty benefits to real business</td></tr><tr><td>Tax-haven company run from India</td><td><strong>POEM rule</strong> (Place of Effective Management): a foreign company whose key decisions are made in India is treated as resident and taxed in India on its global income</td></tr><tr><td>Deal only to save tax</td><td><strong>GAAR</strong> (General Anti-Avoidance Rules), in force in India since 1 April 2017</td></tr></table>"
+  },
+  {
+   "tags": [
+    "Public Finance & Taxation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set7-6",
+   "front": "<p>On a <strong>Laffer curve</strong>, Country A's tax rate is below the rate that brings in the most revenue. Country B's rate is above it. Both cut their tax rate by 5 percentage points.</p><p>What happens to tax revenue in each country? What is the revenue at tax rates of 0% and 100%?</p>",
+   "back": "<p><img src=\"media/934a9d7a3fc74f74f6f968979c2d01f0feb270704f197d46371e8d24d0f49860.webp\" alt=\"\"></p><ul><li>In the graph, A is to the left of t* (the revenue-maximising rate) and B is to its right. Both move 5 points left.</li><li>Country A: revenue <strong>falls</strong>. Below the peak, the loss from the lower rate is bigger than the gain from more activity.</li><li>Country B: revenue <strong>rises</strong>. Above the peak, high rates discourage work and investment and encourage evasion. A cut brings enough activity back into the tax net to raise collections.</li><li>At 0%, revenue is zero because nothing is taxed. At 100%, revenue is also zero because nobody would earn taxable income.</li><li>So revenue rises and then falls as the rate goes up, giving an upside-down U shape. The curve is named after the economist Arthur Laffer.</li></ul>"
+  }
+ ]
+}
