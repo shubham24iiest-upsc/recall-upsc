@@ -1,0 +1,47 @@
+{
+ "pack": "economy-recall-9",
+ "deck": "economy",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set6-1",
+   "front": "<p>Over one year, the rupee's NEER (Nominal Effective Exchange Rate) index <strong>fell by 3%</strong> while its REER (Real Effective Exchange Rate) index <strong>rose by 2%</strong>. In both indices a rise means the rupee has become stronger.</p><p>Consider the following statements:</p><p>1. The rupee lost value in nominal terms against the basket of trading partners' currencies.</p><p>2. Prices in India rose faster than prices in partner countries.</p><p>3. Indian exports became more price-competitive during the year.</p><p>Which of the statements given above are correct?</p><p>(a) 1 only<br>(b) 1 and 2 only<br>(c) 2 and 3 only<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1 and 2 only</strong></h3><ul><li>Statement 1 is correct. A fall in NEER means nominal depreciation against the basket.</li><li>Statement 2 is correct. REER is roughly NEER adjusted for relative prices:<br>REER ≈ NEER × (Indian prices ÷ partner prices)<br>NEER fell but REER rose, so Indian prices must have risen faster, by about 5 percentage points.</li><li>Statement 3 is wrong. A rise in REER is a real appreciation. Higher inflation more than cancelled the nominal fall, so exports became less competitive.</li></ul>"
+  },
+  {
+   "tags": [
+    "International Economics"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set6-2",
+   "front": "<p>Two students are discussing <strong>the rupee's exchange rate indices</strong>.</p><p><strong>Student A:</strong> The rupee's NEER (Nominal Effective Exchange Rate) index has fallen by 6% over three years. A weaker rupee makes our goods cheaper abroad, so Indian exports must have become more competitive.</p><p><strong>Student B:</strong> I agree the rupee has lost about 6% against the basket in nominal terms. But NEER ignores prices. If inflation in India was higher than in partner countries, the REER (Real Effective Exchange Rate) may have risen, and our exports may have become less competitive. To judge competitiveness we need the REER.</p><p>Who is right?</p><p>(a) Only Student A<br>(b) Only Student B<br>(c) Both A and B<br>(d) Neither A nor B</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only Student B</strong></h3><ul><li>Both agree on what the NEER shows: a nominal depreciation of about 6% against a weighted basket of currencies.</li><li>They differ on what it means for exports. Student A uses the NEER to judge competitiveness. That needs the REER, which adjusts the NEER for prices:<br>REER ≈ NEER × (Indian prices ÷ partner prices)</li><li>Example: NEER falls 6% and Indian prices rise 8 percentage points more than partners' prices. REER then rises about 2%, so exports become less competitive despite the weaker rupee.</li><li>RBI publishes both indices for a 40-currency basket with 2015–16 as the base year.</li></ul>"
+  },
+  {
+   "tags": [
+    "Budget & Fiscal Policy"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set6-4",
+   "front": "<p>A government's budget (₹ lakh crore):</p><ul><li>Revenue receipts: 30</li><li>Non-debt capital receipts (loan recoveries, disinvestment): 2</li><li>Revenue expenditure: 38, of which interest payments: 10</li><li>Capital expenditure: 12</li></ul><p>Find the fiscal deficit, revenue deficit and primary deficit. What share of borrowing goes into revenue spending?</p>",
+   "back": "<p>Total expenditure = 38 + 12 = 50</p><p><strong>Fiscal deficit</strong> = Total expenditure − (Revenue receipts + Non-debt capital receipts)<br>= 50 − (30 + 2) = <strong>18</strong></p><p><strong>Revenue deficit</strong> = Revenue expenditure − Revenue receipts<br>= 38 − 30 = <strong>8</strong></p><p><strong>Primary deficit</strong> = Fiscal deficit − Interest payments<br>= 18 − 10 = <strong>8</strong></p><p>Share of borrowing used for revenue spending = Revenue deficit ÷ Fiscal deficit<br>= 8 ÷ 18 ≈ <strong>44%</strong></p><p>So nearly half of what the government borrows pays for day-to-day spending, not for building assets. That is the main worry about a high revenue deficit.</p>"
+  },
+  {
+   "tags": [
+    "Budget & Fiscal Policy"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "set6-6",
+   "front": "<p>What happens to the <strong>fiscal deficit</strong> and the <strong>revenue deficit</strong> in each case?</p><ul><li>The government sells part of its stake in a public sector company for ₹50,000 crore.</li><li>The government raises an extra ₹1 lakh crore by selling bonds.</li><li>A higher excise duty on fuel brings in ₹20,000 crore more.</li></ul>",
+   "back": "<table><tr><td><strong>Case</strong></td><td><strong>Fiscal deficit</strong></td><td><strong>Revenue deficit</strong></td></tr><tr><td>Disinvestment</td><td><strong>Falls</strong></td><td>No change. It is a capital receipt</td></tr><tr><td>Selling bonds</td><td><strong>No change</strong></td><td>No change</td></tr><tr><td>Higher excise duty</td><td><strong>Falls</strong></td><td><strong>Falls</strong>. It is a revenue receipt</td></tr></table><p>Borrowing does not reduce the fiscal deficit. The fiscal deficit <strong>is</strong> the amount the government has to borrow, so borrowing more only finances it.</p>"
+  }
+ ]
+}
