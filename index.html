@@ -194,6 +194,9 @@ code{background:#f3f1ec;padding:1px 6px;border-radius:5px;font-size:12.5px}
 .topic.on .box{background:var(--c,var(--accent));border-color:var(--c,var(--accent))}
 .topic.on .box::after{content:"✓"}
 .topic .n{margin-left:auto;white-space:nowrap;font-size:11.5px;color:var(--muted);font-weight:700}
+.topic .wk{font-size:10px;font-weight:800;color:#4b48b8;background:#ecebff;border-radius:10px;padding:1px 6px}
+.weeks{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 4px;font-size:12.5px}
+.weeks .chip{padding:6px 12px}.weeks .chip small{font-weight:600;opacity:.75;margin-left:2px}
 .topic .d{font-size:10.5px;color:#b9473a;font-weight:800;margin-left:6px}
 .topic.starcat{background:#fff8e1;border-color:#f0d88a}.topic.starcat.on{background:#fff0bf;border-color:#e0b43a}
 .btabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:16px;background:#f3f0ea}
@@ -690,7 +693,7 @@ const isMarked=c=>(c.tags||[]).includes('Marked');
 function toggleMark(id,ev){ if(ev)ev.stopPropagation(); const c=db.cards.find(x=>x.id===id); c.tags=c.tags||[];
   c.tags=isMarked(c)?c.tags.filter(t=>t!=='Marked'):[...c.tags,'Marked']; save(); render(); }
 
-let browseMode='grid', browseGrade='';
+let browseMode='grid', browseGrade='', browseWeek=0;
 function tileHTML(c){
   const g=GRADES[gradeOf(c)], back=c.html?(plain(c.back)||hasImg(c.back)):c.back;
   return `<div class="tile" onclick="editCard('${c.id}')" style="--gbg:${g.bg};--gink:${g.ink}">
@@ -704,8 +707,11 @@ function tileHTML(c){
 }
 function browseView(){
   const now=Date.now(); let cs=browseDeck?cardsFor({deck:browseDeck}):db.cards;
-  const topics=[...new Set(cs.filter(c=>!browseBatch||batchOf(c)===browseBatch).flatMap(topicsOf))].sort();
+  if(browseBatch!=='PNP 2027')browseWeek=0;
+  const wkList=browseBatch==='PNP 2027'?[...new Set(cs.filter(c=>batchOf(c)==='PNP 2027').map(weekOf).filter(Boolean))].sort((a,b)=>a-b):[];
+  const topics=[...new Set(cs.filter(c=>!browseBatch||batchOf(c)===browseBatch).filter(c=>!browseWeek||weekOf(c)===browseWeek).flatMap(topicsOf))].sort();
   if(browseBatch)cs=cs.filter(c=>batchOf(c)===browseBatch);
+  if(browseWeek)cs=cs.filter(c=>weekOf(c)===browseWeek);
   if(browseTopic)cs=cs.filter(c=>topicsOf(c).includes(browseTopic));
   if(browseGrade)cs=cs.filter(c=>browseGrade==='Marked'?isMarked(c):gradeOf(c)===browseGrade);
   if(browseQ){const q=browseQ.toLowerCase(); cs=cs.filter(c=>(plain(c.front)+' '+plain(c.back)+' '+topicsOf(c).join(' ')).toLowerCase().includes(q));}
@@ -721,13 +727,14 @@ function browseView(){
       return `<tr><td style="max-width:320px">${isMarked(c)?'<span style="color:#e0a400">★</span> ':''}${snippet(c,'front')}<div class="muted" style="font-size:11.5px;margin-top:4px">${esc(topicsOf(c).filter(t=>t!=='Marked').join(' · '))}</div></td><td class="muted" style="max-width:340px">${snippet(c,'back')}</td><td><span class="tag" style="${deckVars(d)};background:var(--bgc);color:var(--c)">${esc(d?d.name:'')}</span></td><td>${st}</td><td style="white-space:nowrap">${moveBtn(c,'btn sm')} <button class="btn sm" onclick="editCard('${c.id}')">✎ Edit</button></td></tr>`}).join('');
     body=`<div class="panel" style="padding:6px 16px;overflow-x:auto"><table><thead><tr><th>Question</th><th>Answer</th><th>Subject</th><th>Status</th><th></th></tr></thead><tbody>${rows||'<tr><td colspan="5" class="empty">No cards match</td></tr>'}</tbody></table></div>`;
   }
-  return `<div class="head"><div><div class="eyebrow">Card library</div><h1>${browseDeck?esc(deckOf(browseDeck)?.name||''):'All cards'}</h1><p>${cs.length} cards${browseTopic?' · topic: '+esc(browseTopic):''}${browseGrade?' · '+esc(browseGrade):''}</p></div>
+  return `<div class="head"><div><div class="eyebrow">Card library</div><h1>${browseDeck?esc(deckOf(browseDeck)?.name||''):'All cards'}</h1><p>${cs.length} cards${browseWeek?' · Week '+browseWeek:''}${browseTopic?' · topic: '+esc(browseTopic):''}${browseGrade?' · '+esc(browseGrade):''}</p></div>
     <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
       <div class="seg"><button class="${browseMode==='grid'?'on':''}" onclick="browseMode='grid';render()">▦ Cards</button><button class="${browseMode==='table'?'on':''}" onclick="browseMode='table';render()">☰ List</button></div>
       <select style="width:auto;min-width:200px" onchange="go('browse',this.value)"><option value="">All subjects</option>${db.decks.map(d=>`<option value="${d.id}" ${d.id===browseDeck?'selected':''}>${esc(d.name)}</option>`).join('')}</select></div></div>
   <div class="searchbar"><input type="text" id="bq" placeholder="Search questions, answers, topics…" value="${esc(browseQ)}" oninput="browseQ=this.value;clearTimeout(window._bq);window._bq=setTimeout(()=>{render();const i=$('#bq');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)">
     <div class="seg">${['','PNP 2026','PNP 2027'].map(b=>`<button class="${browseBatch===b?'on':''}" onclick="browseBatch='${b}';browseTopic='';render()">${b||'All batches'}</button>`).join('')}</div>
-    <select style="width:auto" onchange="browseTopic=this.value;render()"><option value="">All topics (${topics.length})</option>${topics.map(t=>`<option ${t===browseTopic?'selected':''}>${esc(t)}</option>`).join('')}</select></div>
+    <select style="width:auto" onchange="browseTopic=this.value;render()"><option value="">All topics (${topics.length})</option>${topics.map(t=>`<option ${t===browseTopic?'selected':''}>${esc(t)}</option>`).join('')}</select>
+    ${wkList.length?`<select style="width:auto" onchange="browseWeek=+this.value;browseTopic='';render()"><option value="0">All weeks</option>${wkList.map(w=>`<option value="${w}" ${w===browseWeek?'selected':''}>Week ${w}</option>`).join('')}</select>`:''}</div>
   <div class="gchips">${gradeChips}<span class="muted" style="font-size:12px;margin-left:4px">Grade = how firmly you know it (A strongest · F forgotten)</span></div>
   ${movedBar()}${body}`;
 }
@@ -816,6 +823,17 @@ let rv=null, rvTopicList=[];
 /* batches: every card belongs to a PNP batch; cards without one are the older PNP 2026 set */
 const BATCHES=['PNP 2026','PNP 2027'];
 function batchOf(c){ return c.batch||'PNP 2026'; }
+/* PNP 2027 class weeks, per subject: topic -> week number (25 Dec 2026) */
+const WEEKS_2027={
+  polity:{'Amendment':1,'Constituent Assembly':1,'DPSP':1,'Fundamental Rights':1,'Political Concepts':1,'Preamble':1,'Salient Features':1,'Union & States':1,'Federal System':1,'Parliamentary System':1,
+    'Emergency':2,'High Court':2,'Key Judgements':2,'Lok Adalats & Special Courts':2,'PM & CoM':2,'Parliament':2,'Parliament and State Legislature':2,'President':2,'Supreme Court':2,
+    'Constitutional Bodies':3,'Election':3,'Non Constitutional Bodies':3,'Official Language':3,'Panchayat':3,'Schedule Areas':3,'Municipalities':3,'Union Territory':3,'Inter State Relations':3,'Special Provisions':3,'Attorney General':3},
+  economy:{'Inflation':1,'Macroeconomics':1,'Microeconomics':1,'National Income Accounting':1,'Poverty & Inequality':1,'Unemployment':1,
+    'Banking':2,'Financial Institutions':2,'Monetary Policy':2,'Money':2,'Financial Markets':2,
+    'Budget & Fiscal Policy':3,'Industry & Services':3,'International Economics':3,'Planning & Infrastructure':3,'Public Finance & Taxation':3}};
+function weekOfTopic(deckId,t){ const m=WEEKS_2027[deckId]; return (m&&m[t])||0; }
+function weekOf(c){ if(batchOf(c)!=='PNP 2027')return 0; for(const t of topicsOf(c)){ const w=weekOfTopic(c.deckId,t); if(w)return w; } return 0; }
+function weeksIn(deckId,topics){ return [...new Set(topics.map(t=>weekOfTopic(deckId,t)).filter(Boolean))].sort((a,b)=>a-b); }
 const rvKey=(c,t)=>batchOf(c)+'|'+t;
 let browseBatch='';
 /* ---- moving PNP 2026 cards into PNP 2027 ---- */
@@ -921,7 +939,12 @@ function drawRevise(){
   [...rv.sel].forEach(k=>{const b=k.split('|')[0]; if(bt[b])bt[b].sel++;});
   const topicStats={}; cs.filter(c=>batchOf(c)===rv.tab).forEach(c=>topicsOf(c).forEach(t=>{const s=topicStats[t]||(topicStats[t]={n:0,due:0});s.n++;if(isDue(c,now))s.due++;}));
   if(!topicStats['Marked'])topicStats['Marked']={n:0,due:0}; // starred cards always shown as a category
-  const topics=Object.keys(topicStats).sort((a,b)=>(b==='Marked')-(a==='Marked')||topicStats[b].n-topicStats[a].n||a.localeCompare(b));
+  const wkT=t=>rv.tab==='PNP 2027'?(weekOfTopic(rv.deck,t)||99):0;
+  const topics=Object.keys(topicStats).sort((a,b)=>(b==='Marked')-(a==='Marked')||wkT(a)-wkT(b)||topicStats[b].n-topicStats[a].n||a.localeCompare(b));
+  const weeks=rv.tab==='PNP 2027'?weeksIn(rv.deck,topics):[];
+  const wkTopics=w=>topics.filter(t=>weekOfTopic(rv.deck,t)===w);
+  const wkOn=w=>topics.filter(t=>t!=='Marked').every(t=>rv.sel.has(rv.tab+'|'+t)===(weekOfTopic(rv.deck,t)===w));
+  const wkN=w=>wkTopics(w).reduce((a,t)=>a+topicStats[t].n,0);
   rvTopicList=topics; const selHere=topics.filter(t=>rv.sel.has(rv.tab+'|'+t)).length;
   const {pick,mix,poolSize}=rvQueue();
   const presets=[10,20,30,50];
@@ -936,14 +959,17 @@ function drawRevise(){
       <div class="btabs">${BATCHES.map(b=>`<button class="${rv.tab===b?'on':''}" ${bt[b].n?'':'disabled'} onclick="rv.tab='${b}';drawRevise()"><span>${b}</span><small>${bt[b].n} cards${bt[b].sel?` · ${bt[b].sel} topic${bt[b].sel===1?'':'s'} picked`:''}</small></button>`).join('')}</div>
       <div class="lbl" style="margin-top:12px"><span style="text-transform:none;letter-spacing:0;font-weight:600">${rv.tab}: ${selHere} of ${topics.length} topics selected</span>
       <span><button onclick="rvTopicList.forEach(t=>rv.sel.add(rv.tab+'|'+t));drawRevise()">Select all</button> · <button onclick="rvTopicList.forEach(t=>rv.sel.delete(rv.tab+'|'+t));drawRevise()">Clear</button></span></div>
+      ${weeks.length?`<div class="weeks"><span class="muted">By week:</span>${weeks.map(w=>`<button class="chip ${wkOn(w)?'on':''}" onclick="rvWeek(${w})">Week ${w} <small>${wkN(w)}</small></button>`).join('')}</div>`:''}
       ${topics.length?'':`<p class="muted" style="font-size:13px">No ${rv.tab} cards in this subject yet.</p>`}
-      <div class="topics-list">${topics.map((t,i)=>`<div class="topic ${t==='Marked'?'starcat':''} ${rv.sel.has(rv.tab+'|'+t)?'on':''}" onclick="rvToggle(${i})" ${t==='Marked'&&!topicStats[t].n?'title="Star cards in the Card library to fill this"':''}><span class="box"></span><span>${t==='Marked'?'★ Starred cards':esc(t)}</span><span class="n">${topicStats[t].n}${topicStats[t].due?`<span class="d">${topicStats[t].due} due</span>`:''}</span></div>`).join('')}</div></div>
+      <div class="topics-list">${topics.map((t,i)=>`<div class="topic ${t==='Marked'?'starcat':''} ${rv.sel.has(rv.tab+'|'+t)?'on':''}" onclick="rvToggle(${i})" ${t==='Marked'&&!topicStats[t].n?'title="Star cards in the Card library to fill this"':''}><span class="box"></span><span>${t==='Marked'?'★ Starred cards':esc(t)}</span>${rv.tab==='PNP 2027'&&weekOfTopic(rv.deck,t)?`<span class="wk">W${weekOfTopic(rv.deck,t)}</span>`:''}<span class="n">${topicStats[t].n}${topicStats[t].due?`<span class="d">${topicStats[t].due} due</span>`:''}</span></div>`).join('')}</div></div>
     <div class="rv-sec"><div class="lbl"><span>Order</span></div>
       <div class="seg"><button class="${rv.order==='smart'?'on':''}" onclick="rv.order='smart';drawRevise()">Due first</button><button class="${rv.order==='shuffle'?'on':''}" onclick="rv.order='shuffle';drawRevise()">Shuffle</button></div></div>
     <div class="rv-sum"><span><b>${pick.length} question${pick.length===1?'':'s'}</b> · ${mix.due} due · ${mix.new} new${mix.extra?` · ${mix.extra} extra practice`:''}</span><span>≈ ${Math.max(1,Math.round(pick.length*8/60))} min</span></div>
     <div class="row"><button class="btn" onclick="closeModal()">Cancel</button><button class="btn gold" style="background:var(--c)" onclick="rvStart()" ${pick.length?'':'disabled'}>Start revision →</button></div>
   </div>`);
 }
+function rvWeek(w){ const only=rvWeekOnly(w); rvTopicList.forEach(t=>{ if(t==='Marked')return; const k=rv.tab+'|'+t; (!only&&weekOfTopic(rv.deck,t)===w)?rv.sel.add(k):rv.sel.delete(k); }); drawRevise(); }
+function rvWeekOnly(w){ const ts=rvTopicList.filter(t=>t!=='Marked'); return ts.some(t=>weekOfTopic(rv.deck,t)===w)&&ts.every(t=>rv.sel.has(rv.tab+'|'+t)===(weekOfTopic(rv.deck,t)===w)); }
 function rvToggle(i){const k=rv.tab+'|'+rvTopicList[i]; rv.sel.has(k)?rv.sel.delete(k):rv.sel.add(k); drawRevise();}
 function rvStart(){const {pick}=rvQueue(); if(!pick.length)return; closeModal(); beginQueue(pick.map(c=>c.id));}
 
