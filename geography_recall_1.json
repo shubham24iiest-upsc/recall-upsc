@@ -1,0 +1,287 @@
+{
+ "pack": "geography-recall-1",
+ "deck": "geography",
+ "batch": "PNP 2027",
+ "cards": [
+  {
+   "tags": [
+    "Universe & Origin of Earth"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-1",
+   "front": "<p>Three students discuss the origin of the universe:</p><p>‘X’: Edwin Hubble gave evidence that the universe is expanding.</p><p>‘Y’: In the balloon example, the dots themselves grow bigger as the balloon inflates, just as galaxies themselves are expanding.</p><p>‘Z’: Hoyle's steady state concept considered the universe to be roughly the same at any point of time.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Only X and Z are correct</strong></h3><ul><li>X is right. As time passes, galaxies move further apart.</li><li>Y is wrong. The space between galaxies is increasing, but observations do not support the expansion of the galaxies themselves. So the balloon example is only partially correct.</li><li>Z is right. The scientific community now favours the expanding universe because of greater evidence.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 13. Red marks the fact the question changes.</em></p><p><img src=\"media/6c2df145196984a25cd15beed0799d845bce03708a650311c1965f7447498473.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Universe & Origin of Earth"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-3",
+   "front": "<p>Name the process behind each stage of the earth's evolution:</p><ul><li>Heavier materials like iron sank towards the centre and lighter ones rose, forming crust, mantle and core.</li><li>Gases and water vapour poured out of the cooling interior.</li><li>Free oxygen filled the oceans and then the atmosphere.</li><li>Many small planetesimals joined together to form a few large planets.</li></ul>",
+   "back": "<table><tr><td><strong>Stage</strong></td><td><strong>Process</strong></td></tr><tr><td>Layers formed by density</td><td><strong>Differentiation</strong></td></tr><tr><td>Gases released from the interior</td><td><strong>Degassing</strong></td></tr><tr><td>Oxygen added</td><td><strong>Photosynthesis</strong>, which evolved about 2,500–3,000 million years ago</td></tr><tr><td>Planetesimals to planets</td><td><strong>Accretion</strong></td></tr></table><p>The early atmosphere from degassing had water vapour, nitrogen, carbon dioxide, methane and ammonia, with very little free oxygen. Oceans formed within 500 million years of the earth's formation.</p>"
+  },
+  {
+   "tags": [
+    "Universe & Origin of Earth"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-4",
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> The earth receives slightly more insolation on 3 January than on 4 July.</p><p><strong>Statement-II:</strong> On 3 January the earth is farthest from the sun (aphelion), and on 4 July it is nearest to the sun (perihelion).</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Statement-I is correct but Statement-II is incorrect</strong></h3><ul><li>Statement-I is correct. Statement-II is wrong.</li><li>NCERT says the reverse. On 3 January the earth is nearest to the sun (perihelion, 147 million km). On 4 July it is farthest (aphelion, 152 million km). That is exactly why 3 January gets slightly more insolation.</li><li>This difference has little effect on daily weather. It is masked by the distribution of land and sea and by atmospheric circulation.</li><li>The tilt of the earth's axis (66½° with the plane of its orbit) has a much greater influence on insolation at different latitudes.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 67. Red marks the fact the question changes.</em></p><p><img src=\"media/16e9e04d9f04c30f1c32f63dc76b2f57efeeda06917c20dada0699237018479e.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Interior, Earthquakes & Volcanoes"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-5",
+   "front": "<p>Consider the following statements about earthquake shadow zones:</p><p>1. Seismographs within 105° of the epicentre record both P-waves and S-waves.</p><p>2. The shadow zone of P-waves is a band between 105° and 145° from the epicentre.</p><p>3. The shadow zone of S-waves is smaller than that of P-waves.</p><p>4. The S-wave shadow zone covers a little over 40 per cent of the earth's surface.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 4 only<br>(c) 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 4 only</strong></h3><ul><li>🟨 Statement 1 is correct.</li><li>🟩 Statement 2 is correct.</li><li>🟦 Statement 3 is wrong. The entire zone beyond 105° gets no S-waves, so the S-wave shadow zone is much larger than that of P-waves.</li><li>🟪 Statement 4 is correct.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 20. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/6ebb138686496b86f3f4b3da9898687c4aac2e54eebff2b78fb9836bdb90b479.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Interior, Earthquakes & Volcanoes"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-7",
+   "front": "<p>Is each a <strong>direct</strong> or an <strong>indirect</strong> source of information about the earth's interior?</p><ul><li>Rocks from deep mines</li><li>Deep drilling such as at Kola</li><li>Magma from a volcanic eruption</li><li>Meteors</li><li>Gravity anomalies</li><li>Seismic waves</li></ul>",
+   "back": "<table><tr><td><strong>Source</strong></td><td><strong>Type</strong></td></tr><tr><td>Deep mines (gold mines of South Africa are 3–4 km deep)</td><td><strong>Direct</strong></td></tr><tr><td>Deep drilling (Kola has reached 12 km)</td><td><strong>Direct</strong></td></tr><tr><td>Volcanic magma</td><td><strong>Direct</strong>, though the depth of its source is hard to know</td></tr><tr><td>Meteors</td><td><strong>Indirect</strong>. Their material is not from the earth's interior, but is similar to it</td></tr><tr><td>Gravity anomalies</td><td><strong>Indirect</strong>. They show how mass is distributed in the crust</td></tr><tr><td>Seismic waves</td><td><strong>Indirect</strong>. The most important source</td></tr></table>"
+  },
+  {
+   "tags": [
+    "Interior, Earthquakes & Volcanoes"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-8",
+   "front": "<p>Which type of volcano is described?</p><ul><li>Made of very fluid basalt, not steep, the largest volcanoes barring basalt flows, as in Hawaii.</li><li>Cooler, more viscous lava, explosive eruptions, layers of lava and ash.</li><li>So explosive that it collapses on itself, leaving a depression.</li></ul>",
+   "back": "<table><tr><td><strong>Description</strong></td><td><strong>Type</strong></td></tr><tr><td>Fluid basalt, Hawaii</td><td><strong>Shield volcano</strong></td></tr><tr><td>Viscous lava, layered</td><td><strong>Composite volcano</strong></td></tr><tr><td>Collapses on itself</td><td><strong>Caldera</strong>, the most explosive type. Its huge magma chamber lies close to the surface</td></tr></table>"
+  },
+  {
+   "tags": [
+    "Interior, Earthquakes & Volcanoes"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-10",
+   "front": "<p>Consider the following statements about the Indian plate:</p><p>1. Its northern boundary along the Himalayas is a continent-continent convergence.</p><p>2. India collided with Asia about 40–50 million years ago.</p><p>3. About 140 million years ago, the subcontinent was as far south as 50°S.</p><p>4. Its boundary with the Antarctic plate is a convergent boundary.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 3 only<br>(c) 2, 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 3 only</strong></h3><ul><li>🟨 Statement 1 is correct.</li><li>🟩 Statement 2 is correct.</li><li>🟦 Statement 3 is correct.</li><li>🟪 Statement 4 is wrong. The India–Antarctic boundary is an oceanic ridge, a divergent boundary.</li><li>India started its northward journey about 200 million years ago, when Pangaea broke up.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 34. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/7843d2cf039e5df972213cf5fc9735660a208de8f3bbe350192dfbe3fd4e1401.webp\" alt=\"\"></p><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 34. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/eda9e8bb8aaf0763a1312d9fcccda7be94a29b59358f8a75011829a2311e610c.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Geomorphic Processes & Landforms"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-12",
+   "front": "<p>Name the karst landform:</p><ul><li>A funnel-shaped opening in limestone, a few sq m to a hectare in area.</li><li>A long trench formed when sinkholes and dolines join.</li><li>Grooves and ridges left by uneven solution along joints.</li><li>Icicle-like forms hanging from a cave roof.</li><li>Forms rising from the cave floor below dripping water.</li></ul>",
+   "back": "<p><img src=\"media/b61301c04eb59b9fcca2e7e81b10009d171535bd421d911e27bc87900eb616c0.webp\" alt=\"\"></p><table><tr><td><strong>Description</strong></td><td><strong>Landform</strong></td></tr><tr><td>Funnel-shaped opening</td><td><strong>Sinkhole</strong>. A collapse sink is also called a doline</td></tr><tr><td>Joined sinkholes</td><td><strong>Valley sink or uvala</strong></td></tr><tr><td>Grooves and ridges</td><td><strong>Lapies</strong>, which may turn into limestone pavements</td></tr><tr><td>Hanging from the roof</td><td><strong>Stalactites</strong></td></tr><tr><td>Rising from the floor</td><td><strong>Stalagmites</strong></td></tr></table><p>The first three are erosional landforms. Stalactites and stalagmites are depositional.</p>"
+  },
+  {
+   "tags": [
+    "Geomorphic Processes & Landforms"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-13",
+   "front": "<p>Two students are discussing <strong>exfoliation</strong>.</p><p><strong>Student A:</strong> Exfoliation is a chemical weathering process, just like carbonation and oxidation.</p><p><strong>Student B:</strong> Exfoliation is not a process at all. It is the result: curved sheets flake off rocks because of unloading and expansion and contraction caused by temperature changes.</p><p>Who is right?</p><p>(a) Only Student A<br>(b) Only Student B<br>(c) Both A and B<br>(d) Neither A nor B</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only Student B</strong></h3><ul><li>Both agree that rocks get rounded surfaces when exfoliation happens.</li><li>They differ on whether it is a process. NCERT calls it a result, not a process, so Student A is wrong.</li><li>Exfoliation domes result from unloading. Tors result from thermal expansion.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 41.</em></p><p><img src=\"media/07f9425e15bae91a2e59906e652e04f2e5b8627fbc2be553184d9961e1118169.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Geomorphic Processes & Landforms"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-15",
+   "front": "<p>Consider the following statements about meanders:</p><p>1. A meander is a type of channel pattern, not a landform.</p><p>2. Water flowing over very gentle gradients tends to work sideways on the banks.</p><p>3. Loose alluvial banks with many irregularities help meanders form.</p><p>4. The Coriolis force plays no part in meandering.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 3 only<br>(c) 2, 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 3 only</strong></h3><ul><li>🟨 Statement 1 is correct.</li><li>🟩 Statement 2 is correct.</li><li>🟦 Statement 3 is correct.</li><li>🟪 Statement 4 is wrong. NCERT lists the Coriolis force as a reason: it deflects flowing water just as it deflects wind.</li><li>As meanders grow into deep loops, they may get cut off and be left as oxbow lakes.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 51. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/636790313c08f53213f0069c405d5f8cfc5a8249c9847bb6914c9db5a15bed4c.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-16",
+   "front": "<p>Three students discuss the troposphere:</p><p>‘X’: It is about 8 km thick near the poles and about 18 km thick at the equator.</p><p>‘Y’: Temperature in it falls by 1°C for every 165 m of height.</p><p>‘Z’: The air at the tropopause is colder over the poles than over the equator.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Only X and Y are correct</strong></h3><ul><li>X is right. Strong convection carries heat to great heights at the equator.</li><li>Y is right.</li><li>Z is wrong. The tropopause is about minus 80°C over the equator and about minus 45°C over the poles. It is colder over the equator, because the troposphere is thicker there.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 65.</em></p><p><img src=\"media/bdc16379327d1cf4c262af613bb6aa8b6b1b6d458c0e4bbbfc5ac4deb7c6911b.webp\" alt=\"\"></p><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 65. Red marks the fact the question changes.</em></p><p><img src=\"media/d436e8d892f56ea80d02139f325d9eded1ae0dc5510607118040840671bb9f03.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-17",
+   "front": "<p>Consider the following statements:</p><p>1. Water vapour in the atmosphere decreases with altitude.</p><p>2. Water vapour decreases from the equator towards the poles.</p><p>3. Dust particles are more concentrated in equatorial and polar regions than in subtropical and temperate regions.</p><p>4. Dust and salt particles act as nuclei around which water vapour condenses.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 4 only<br>(c) 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 4 only</strong></h3><ul><li>Statements 1, 2 and 4 are correct.</li><li>Statement 3 is wrong. Dust is higher in subtropical and temperate regions because of dry winds.</li><li>Water vapour can be 4 per cent of air by volume in the warm, wet tropics and less than 1 per cent in cold deserts and polar regions.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 65. Red marks the fact the question changes.</em></p><p><img src=\"media/06e3aeb2d679cd28fa2dd0cb2a44198775ce47164258b9777adb830068805c06.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-19",
+   "front": "<p>Consider the following statements:</p><p><strong>Statement-I:</strong> The atmosphere is heated mainly from below, by the earth, rather than directly by the sun.</p><p><strong>Statement-II:</strong> The atmosphere is largely transparent to short-wave solar radiation but absorbs long-wave terrestrial radiation through carbon dioxide and other greenhouse gases.</p><p>Which one of the following is correct in respect of the above statements?</p><p>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I<br>(b) Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I<br>(c) Statement-I is correct but Statement-II is incorrect<br>(d) Statement-I is incorrect but Statement-II is correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Both Statement-I and Statement-II are correct and Statement-II explains Statement-I</strong></h3><ul><li>🟨 Statement-I is correct. The earth, once heated, radiates long waves that heat the atmosphere from below.</li><li>🟩 Statement-II is correct, and it explains Statement-I.</li><li>That is why places near sea level are warmer than places at higher elevations.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 68. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/173edadb030db39b2beeea62ba657dafe5b07591f4ae8bf36171a479f4300205.webp\" alt=\"\"></p><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 69. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/9dd74e50ab2edc13a3a6f20ab9250aeda7645c2529f767561e4cad520e5063f3.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-22",
+   "front": "<p>Three students discuss January isotherms:</p><p>‘X’: Isotherms deviate from the latitudes more in January than in July, especially in the northern hemisphere.</p><p>‘Y’: In January, isotherms bend northward over the North Atlantic because of the Gulf Stream and North Atlantic Drift.</p><p>‘Z’: In the southern hemisphere, isotherms bend more sharply than in the northern hemisphere because of the larger oceans.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Only X and Y are correct</strong></h3><ul><li>X is right. The northern hemisphere has much more land.</li><li>Y is right. Over Europe the isotherms bend southward, and the bend is strongest over the Siberian plain.</li><li>Z is wrong. The ocean's effect keeps southern isotherms more or less parallel to the latitudes, and the temperature change is more gradual.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 71.</em></p><p><img src=\"media/adbba40924be965b0205327473c58dbffaa30c9fcd47dea10260d8ecba825167.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-24",
+   "front": "<p>Consider the following statements about temperature inversion:</p><p>1. A long winter night with clear skies and still air is ideal for it.</p><p>2. Over polar areas, inversion is normal throughout the year.</p><p>3. Surface inversion makes the lower atmosphere unstable and brings heavy rain.</p><p>4. Air drainage in hills protects plants from frost damage.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 4 only<br>(c) 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 4 only</strong></h3><ul><li>Statements 1, 2 and 4 are correct.</li><li>Statement 3 is wrong. Surface inversion brings stability. Smoke and dust collect below the inversion layer and dense morning fogs are common.</li><li>In air drainage, cold dense air flows down slopes at night and piles up in valley bottoms, with warm air above.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 73.</em></p><p><img src=\"media/96f7653ad30cbebb93515684fd38083e18ce1af6db307d1afcfa7bf2afbb8004.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-27",
+   "front": "<p>Consider the following statements about ENSO (El Niño Southern Oscillation):</p><p>1. El Niño is the appearance of warm water off the coast of Peru, replacing the cool Peruvian current.</p><p>2. During El Niño, the warm water of the central Pacific drifts westward towards Australia and Indonesia.</p><p>3. The Southern Oscillation is the change in pressure conditions over the central Pacific and Australia.</p><p>4. In a strong ENSO year, the dry west coast of South America gets heavy rain while Australia faces drought.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 3 and 4 only<br>(c) 2 and 3 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 3 and 4 only</strong></h3><ul><li>🟨 Statement 1 is correct.</li><li>🟩 Statement 2 is wrong. The warm water drifts eastward, towards the South American coast. That is how it reaches Peru.</li><li>🟦 Statement 3 is correct.</li><li>🟪 Statement 4 is correct.</li><li>ENSO can also bring drought to India and floods to China. It is used for long-range forecasting.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 80. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/43957c30b4c4aa17d95343f2cef33c5de1d806a2548df0cc4d8dde40202d6f8c.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-28",
+   "front": "<p>Name the local wind:</p><ul><li>Blows from sea to land during the day.</li><li>Blows up the valley during the day as slopes heat up.</li><li>Cold air from high plateaus and ice fields draining into a valley.</li><li>Dry air warming as it descends the leeward side of a mountain, able to melt snow quickly.</li></ul>",
+   "back": "<table><tr><td><strong>Description</strong></td><td><strong>Wind</strong></td></tr><tr><td>Sea to land by day</td><td><strong>Sea breeze</strong>. At night the land breeze blows from land to sea</td></tr><tr><td>Up the valley by day</td><td><strong>Valley breeze</strong>. At night the mountain wind blows down</td></tr><tr><td>Cold air from plateaus and ice fields</td><td><strong>Katabatic wind</strong></td></tr><tr><td>Warm dry leeward wind</td><td><strong>A warm wind warmed by the adiabatic process</strong>, such as the Foehn of the Alps and the Chinook of the Rockies</td></tr></table>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-29",
+   "front": "<p>Three students discuss forms of condensation:</p><p>‘X’: Dew forms best on clear, calm nights with high relative humidity and long, cold nights.</p><p>‘Y’: For dew to form, the dew point must be below the freezing point.</p><p>‘Z’: Mist contains more moisture than fog.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Only X and Z are correct</strong></h3><ul><li>X is right.</li><li>Y is wrong. For dew, the dew point must be above the freezing point. When it is at or below freezing, frost forms instead.</li><li>Z is right. Fogs are drier and are common where warm and cold air currents meet. Mists are common over mountains.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 87. Red marks the fact the question changes.</em></p><p><img src=\"media/d288481b1d8c17a91c31b0a9a4db3c9df5613e72aa10037ef79504d5da49b76c.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-31",
+   "front": "<p>Name the cloud type:</p><ul><li>Thin, detached, feathery, always white, at 8,000–12,000 m.</li><li>Like cotton wool, flat base, scattered patches at 4,000–7,000 m.</li><li>Layered clouds covering large parts of the sky.</li><li>Black or dark grey, dense, shapeless, opaque to the sun's rays.</li></ul>",
+   "back": "<table><tr><td><strong>Description</strong></td><td><strong>Cloud</strong></td></tr><tr><td>Feathery, high</td><td><strong>Cirrus</strong></td></tr><tr><td>Cotton wool</td><td><strong>Cumulus</strong></td></tr><tr><td>Layered</td><td><strong>Stratus</strong></td></tr><tr><td>Dark and dense</td><td><strong>Nimbus</strong></td></tr></table><p>Cumulonimbus has great vertical development and brings thunderstorms.</p>"
+  },
+  {
+   "tags": [
+    "Atmosphere & Circulation"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-32",
+   "front": "<p>Consider the following statements about world rainfall:</p><p>1. Between 35° and 40° N and S, rain is heavier on the eastern coasts and decreases westward.</p><p>2. Between 45° and 65° N and S, the westerlies bring rain first to the western margins of continents.</p><p>3. Rainfall over the landmasses is more than over the oceans.</p><p>Which of the statements given above are correct?</p><p>(a) 1 only<br>(b) 1 and 2 only<br>(c) 2 and 3 only<br>(d) 1, 2 and 3</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1 and 2 only</strong></h3><ul><li>🟨 Statement 1 is correct.</li><li>🟩 Statement 2 is correct.</li><li>🟦 Statement 3 is wrong. Oceans get more rain than land because they are great sources of water.</li><li>In general, rainfall decreases from the equator towards the poles.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 89. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/5b7d1bb23fb7ba4c62734b3932956b9359db7347e15042cc7700e25d00ec2a64.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Weather Systems & Climates"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-36",
+   "front": "<p>Which of the following favour the formation of tropical cyclones?</p><p>1. A large sea surface with temperature above 27°C</p><p>2. Presence of the Coriolis force</p><p>3. Large variations in vertical wind speed</p><p>4. Upper divergence above the sea-level system</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 4 only<br>(c) 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 4 only</strong></h3><ul><li>1, 2 and 4 are correct.</li><li>3 is wrong. Small variations in vertical wind speed favour them.</li><li>A pre-existing weak low or low-level cyclonic circulation is the fifth condition.</li><li>Their energy comes from condensation in the towering cumulonimbus clouds around the centre.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 83. Red marks the fact the question changes.</em></p><p><img src=\"media/ad94cc7e4591adbc24f400ef29741fa383b83d0ac09d4256a77e3e8878eb0977.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Weather Systems & Climates"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-37",
+   "front": "<p>Three students discuss a mature tropical cyclone:</p><p>‘X’: The eye is a calm region with sinking air.</p><p>‘Y’: The strongest winds and heaviest rain are found inside the eye.</p><p>‘Z’: The storm weakens on reaching land because its moisture supply is cut off.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Only X and Z are correct</strong></h3><ul><li>X is right.</li><li>Y is wrong. The eye wall around the eye has the strongest spiralling winds, up to 250 km per hour, and torrential rain.</li><li>Z is right. The point where it crosses the coast is its landfall. Cyclones that cross 20°N usually recurve and are more destructive.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 83. Red marks the fact the question changes.</em></p><p><img src=\"media/19ad3c4b2938013418e4837807a0f63886741fc7e9a6a972a9c3c1da741a2a3a.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Weather Systems & Climates"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-39",
+   "front": "<p>Two students are discussing <strong>the Mediterranean climate</strong>.</p><p><strong>Student A:</strong> The Mediterranean climate lies on the west coasts of continents between 30° and 40° latitude. It gets most of its rain in summer, when the subtropical high sits over it.</p><p><strong>Student B:</strong> I agree about where it lies. But in summer the subtropical high keeps it hot and dry. The rain comes in winter, brought by the westerlies.</p><p>Who is right?</p><p>(a) Only Student A<br>(b) Only Student B<br>(c) Both A and B<br>(d) Neither A nor B</p>",
+   "back": "<h3>Correct Answer: <strong>(b) Only Student B</strong></h3><ul><li>Both agree on its location: around the Mediterranean Sea, Central California, Central Chile and the south-east and south-west coasts of Australia.</li><li>They differ on the rainy season. It has hot, dry summers and mild, rainy winters, so Student A is wrong.</li><li>Annual rainfall is 35–90 cm.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 93. Red marks the fact the question changes.</em></p><p><img src=\"media/7bc6aa382931755b7579b5178be4d784103530da239f0aec0f877d0d0974e268.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Oceanography"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-43",
+   "front": "<p>Name the relief feature:</p><ul><li>A volcanic mountain with a pointed summit that does not reach the surface, such as the Emperor chain near Hawaii.</li><li>A flat-topped seamount that has gradually subsided.</li><li>Two chains of mountains separated by a depression, with Iceland as an example.</li><li>A deep valley cutting across the shelf and slope, often from a large river's mouth, like the Hudson.</li><li>A low island of coral reefs around a central lagoon.</li></ul>",
+   "back": "<p><img src=\"media/9c4bc8dbee81e0a234a7108ab074f21c509ed2ff15705a2ab9ca62d985e158f4.webp\" alt=\"\"></p><table><tr><td><strong>Description</strong></td><td><strong>Feature</strong></td></tr><tr><td>Pointed summit</td><td><strong>Seamount</strong></td></tr><tr><td>Flat top</td><td><strong>Guyot</strong></td></tr><tr><td>Iceland</td><td><strong>Mid-oceanic ridge</strong></td></tr><tr><td>Hudson</td><td><strong>Submarine canyon</strong></td></tr><tr><td>Coral ring</td><td><strong>Atoll</strong></td></tr></table><p>More than 10,000 seamounts and guyots exist in the Pacific alone.</p>"
+  },
+  {
+   "tags": [
+    "Oceanography"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-44",
+   "front": "<p>Consider the following statements about ocean temperature:</p><p>1. The highest surface temperature is found slightly north of the equator, not at it.</p><p>2. Oceans of the northern hemisphere are warmer on average than those of the southern hemisphere.</p><p>3. Enclosed seas in high latitudes are warmer than the open seas there.</p><p>4. Offshore winds can lower coastal water temperature by causing upwelling of cold water.</p><p>How many of the above statements are correct?</p><p>(a) Only one<br>(b) Only two<br>(c) Only three<br>(d) All four</p>",
+   "back": "<h3>Correct Answer: <strong>(c) Only three</strong></h3><ul><li>Statements 1, 2 and 4 are correct.</li><li>Statement 3 is wrong. Enclosed seas in low latitudes are warmer than open seas, but in high latitudes they are colder.</li><li>Average temperatures are about 19°C in the northern and 16°C in the southern hemisphere, because the north has more land.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 103. Red marks the fact the question changes.</em></p><p><img src=\"media/ee6af4c32534e182f5070894b59106ab6dc25fa346f344a64ac17d0ca8636253.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Oceanography"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-46",
+   "front": "<p>Is the salinity <strong>high</strong> or <strong>low</strong>, and why?</p><ul><li>Red Sea</li><li>Baltic Sea</li><li>Black Sea</li><li>North Sea</li><li>Bay of Bengal compared with the Arabian Sea</li></ul>",
+   "back": "<table><tr><td><strong>Water body</strong></td><td><strong>Salinity and reason</strong></td></tr><tr><td>Red Sea</td><td><strong>High</strong>, up to 41 parts per thousand. Landlocked</td></tr><tr><td>Baltic Sea</td><td><strong>Low</strong>. Large inflow of river water</td></tr><tr><td>Black Sea</td><td><strong>Very low</strong>. Huge freshwater inflow from rivers</td></tr><tr><td>North Sea</td><td><strong>High</strong> despite high latitude. Saline water brought by the North Atlantic Drift</td></tr><tr><td>Bay of Bengal</td><td><strong>Lower</strong> due to river water. The Arabian Sea is higher due to high evaporation and little fresh water</td></tr></table><p>Normal open ocean salinity is 33–37 parts per thousand.</p>"
+  },
+  {
+   "tags": [
+    "Oceanography"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-49",
+   "front": "<p>Consider the following statements about tides:</p><p>1. The tide-generating force is the difference between the moon's gravitational attraction and the centrifugal force.</p><p>2. On the side of the earth away from the moon, the centrifugal force is stronger and causes the second bulge.</p><p>3. Spring tides occur when the sun and moon are at right angles to the earth.</p><p>4. Tidal ranges are greater than average around 3 January, when the earth is at perihelion.</p><p>Which of the statements given above are correct?</p><p>(a) 1 and 2 only<br>(b) 1, 2 and 4 only<br>(c) 3 and 4 only<br>(d) 1, 2, 3 and 4</p>",
+   "back": "<h3>Correct Answer: <strong>(b) 1, 2 and 4 only</strong></h3><ul><li>Statements 1, 2 and 4 are correct.</li><li>Statement 3 is wrong. Spring tides occur when the sun, moon and earth are in a straight line, at new moon and full moon. At right angles we get neap tides.</li><li>Tides that rise and fall with changes in wind and pressure are surges, not tides.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 109.</em></p><p><img src=\"media/a5e374a6d7a96aaf7539d7417e0a6a5e9458b2a3b6c200c42ee86120f79470a6.webp\" alt=\"\"></p>"
+  },
+  {
+   "tags": [
+    "Oceanography"
+   ],
+   "batch": "PNP 2027",
+   "stage": "",
+   "draft_id": "geo-set1-50",
+   "front": "<p>Three students discuss ocean currents:</p><p>‘X’: Cold currents are usually found on the west coasts of continents in low and middle latitudes.</p><p>‘Y’: In the northern hemisphere, warm currents are found on the west coasts of continents in high latitudes.</p><p>‘Z’: Surface currents make up about 90 per cent of all ocean water.</p><p>Based on the above, select the correct conclusion:</p><p>(a) Only X and Y are correct<br>(b) Only Y and Z are correct<br>(c) Only X and Z are correct<br>(d) All three are correct</p>",
+   "back": "<h3>Correct Answer: <strong>(a) Only X and Y are correct</strong></h3><ul><li>🟨 X is right. This holds in both hemispheres.</li><li>🟩 Y is right. This is why north-western Europe has a mild marine climate.</li><li>🟦 Z is wrong. Surface currents are only about 10 per cent of ocean water, in the upper 400 m. Deep water currents make up the other 90 per cent.</li></ul><p><em>From NCERT Class XI, Fundamentals of Physical Geography, page 111. Each colour matches the statement with the same coloured square.</em></p><p><img src=\"media/e9616ee926268dbe4308a3a2bd670d6d90e84931cb8a94f7bcb087cf6dd29a45.webp\" alt=\"\"></p>"
+  }
+ ]
+}

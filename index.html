@@ -830,7 +830,8 @@ const WEEKS_2027={
     'Constitutional Bodies':3,'Election':3,'Non Constitutional Bodies':3,'Official Language':3,'Panchayat':3,'Schedule Areas':3,'Municipalities':3,'Union Territory':3,'Inter State Relations':3,'Special Provisions':3,'Attorney General':3},
   economy:{'Inflation':1,'Macroeconomics':1,'Microeconomics':1,'National Income Accounting':1,'Poverty & Inequality':1,'Unemployment':1,
     'Banking':2,'Financial Institutions':2,'Monetary Policy':2,'Money':2,'Financial Markets':2,
-    'Budget & Fiscal Policy':3,'Industry & Services':3,'International Economics':3,'Planning & Infrastructure':3,'Public Finance & Taxation':3}};
+    'Budget & Fiscal Policy':3,'Industry & Services':3,'International Economics':3,'Planning & Infrastructure':3,'Public Finance & Taxation':3},
+  geography:{'Universe & Origin of Earth':1,'Interior, Earthquakes & Volcanoes':1,'Geomorphic Processes & Landforms':1,'Atmosphere & Circulation':1,'Weather Systems & Climates':1,'Oceanography':1}};
 function weekOfTopic(deckId,t){ const m=WEEKS_2027[deckId]; return (m&&m[t])||0; }
 function weekOf(c){ if(batchOf(c)!=='PNP 2027')return 0; for(const t of topicsOf(c)){ const w=weekOfTopic(c.deckId,t); if(w)return w; } return 0; }
 function weeksIn(deckId,topics){ return [...new Set(topics.map(t=>weekOfTopic(deckId,t)).filter(Boolean))].sort((a,b)=>a-b); }
@@ -1043,7 +1044,7 @@ function saveCard(){const f=$('#cf').value.trim(), b=$('#cb').value.trim(); if(!
 
 /* ============ boot ============ */
 /* Extra card packs (cards made from your notes, etc). Added on top of existing data — progress, stars and edits are kept. */
-const PACKS=['polity_notes_1.json','polity_recall_1.json','polity_recall_2.json','polity_recall_3.json','polity_recall_4.json','polity_recall_5.json','polity_recall_6.json','polity_recall_7.json','polity_recall_8.json','polity_recall_9.json','polity_recall_10.json','polity_recall_11.json','economy_1.json','economy_2.json','economy_recall_1.json','economy_recall_2.json','economy_recall_3.json','economy_recall_4.json','economy_recall_5.json','economy_recall_6.json','economy_recall_7.json','economy_recall_8.json','economy_recall_9.json','economy_recall_10.json'];
+const PACKS=['polity_notes_1.json','polity_recall_1.json','polity_recall_2.json','polity_recall_3.json','polity_recall_4.json','polity_recall_5.json','polity_recall_6.json','polity_recall_7.json','polity_recall_8.json','polity_recall_9.json','polity_recall_10.json','polity_recall_11.json','economy_1.json','economy_2.json','economy_recall_1.json','economy_recall_2.json','economy_recall_3.json','economy_recall_4.json','economy_recall_5.json','economy_recall_6.json','economy_recall_7.json','economy_recall_8.json','economy_recall_9.json','economy_recall_10.json','geography_recall_1.json'];
 async function applyPacks(target){
   target.packs=target.packs||[]; let added=0;
   for(const file of PACKS){
