@@ -371,8 +371,6 @@ body.focus .flash{min-height:calc(100vh - var(--hdr) - 260px)}
 </header>
 <div class="app">
   <aside>
-    <button class="nav" data-view="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Today<span class="count" id="navDue">0</span></button>
-    <button class="nav" data-view="revise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M20 10A8 8 0 0 0 6 6L4 8M4 14a8 8 0 0 0 14 4l2-2"/></svg>Revise</button>
     <button class="nav" data-view="decks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>Subjects</button>
     <button class="nav" data-view="browse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Card library</button>
     <div class="navlbl">Tools</div>
@@ -624,15 +622,15 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();$('#li
 // tap any card image to see it full size (mind maps, scanned questions)
 document.addEventListener('click',e=>{const im=e.target.closest('.rich img'); if(!im||im.closest('.ed'))return; const lb=$('#lightbox'); lb.querySelector('img').src=im.src; lb.classList.add('show');});
 const VIEWS=['home','revise','decks','browse','stats'];
-let view='home', studyState=null, browseDeck='', reviseFilter='all', browseQ='', browseTopic='';
-function go(v,arg){if(view==='study'&&v!=='study')setTimeout(syncNow,0); view=v; if(v!=='study')studyState=null; if(v==='browse'&&arg!==undefined){browseDeck=arg;browseTopic='';} closeModal(); render(); if(VIEWS.includes(v)){try{history.replaceState(null,'','#'+v)}catch(e){}} window.scrollTo(0,0);}
+let view='decks', studyState=null, browseDeck='', reviseFilter='all', browseQ='', browseTopic='';
+function go(v,arg){if(v==='home'||v==='revise')v='decks'; if(view==='study'&&v!=='study')setTimeout(syncNow,0); view=v; if(v!=='study')studyState=null; if(v==='browse'&&arg!==undefined){browseDeck=arg;browseTopic='';} closeModal(); render(); if(VIEWS.includes(v)){try{history.replaceState(null,'','#'+v)}catch(e){}} window.scrollTo(0,0);}
 document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>go(b.dataset.view));
 const deckVars=d=>d?`--c:${d.c};--bgc:${d.bg}`:'';
 
 function render(){
   document.body.classList.toggle('focus',view==='study');
-  document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.view===view||(view==='study'&&b.dataset.view==='revise')));
-  const k=counts(); $('#navDue').textContent=k.due+k.newToday; $('#hdrDays').textContent=daysTo(PRELIMS);
+  document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.view===view||(view==='study'&&b.dataset.view==='decks')));
+  const nd=$('#navDue'); if(nd){const k=counts(); nd.textContent=k.due+k.newToday;} $('#hdrDays').textContent=daysTo(PRELIMS);
   $('#main').innerHTML = view==='home'?homeView(): view==='revise'?reviseView(): view==='decks'?decksView(): view==='browse'?browseView(): view==='stats'?statsView(): studyView();
 }
 
@@ -1000,7 +998,7 @@ function studyView(){
     return `<div class="study-wrap"><div class="panel done"><div class="seal">✓</div><div class="eyebrow">Session complete</div><h1 style="font-size:38px;margin:10px 0 8px">Well revised.</h1>
       <p class="muted">${n} reviews · ${n?Math.round((n-t[0])/n*100):0}% recalled correctly · ${daysTo(PRELIMS)} days to Prelims</p>
       <div class="tags" style="justify-content:center;margin:20px 0 28px"><span class="tag" style="color:#b9473a;background:var(--again-bg)">Again ${t[0]}</span><span class="tag" style="color:#9a6f10;background:var(--hard-bg)">Hard ${t[1]}</span><span class="tag" style="color:#2b7a52;background:var(--good-bg)">Good ${t[2]}</span><span class="tag" style="color:#3c66b3;background:var(--easy-bg)">Easy ${t[3]}</span></div>
-      <button class="btn gold" onclick="go('home')">Back to dashboard</button></div></div>`;
+      <button class="btn gold" onclick="go('decks')">Back to subjects</button></div></div>`;
   }
   const c=db.cards.find(x=>x.id===s.queue[s.i]), d=deckOf(c.deckId), pct=Math.round(s.done/s.total*100);
   const stTag=c.state==='new'?'New':c.state==='learning'?'Relearning':'Review';
@@ -1082,7 +1080,7 @@ $('#resetBtn').onclick=async(e)=>{const b=e.currentTarget; if(!b.dataset.arm){b.
     if(db&&base&&db.updatedAt&&db.updatedAt!==base.updatedAt&&remote.updatedAt!==base.updatedAt){
       db=mergeStates(base.db,db,remote.db); setBase(JSON.stringify(remote)); try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} }   // both sides changed
     else if(chooseState(db,remote).use==='remote'){ db=remote.db; try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){} setBase(JSON.stringify(remote)); SYNC.at=db.updatedAt; } }
-  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(dropDemoEcon(db))save(); if(dropRemoved(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(applyTagRenames(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'home');
+  if(!db){db=await freshData();save();} else { const n=await applyPacks(db); if(applyMoves(db))save(); if(dropDemoEcon(db))save(); if(dropRemoved(db))save(); if(stripMistakes(db))save(); if(applyFixes(db))save(); if(applyTagRenames(db))save(); if(n){save(); setTimeout(()=>toast(`${n} new cards added to your deck`),400);} } const h0=(location.hash||'').slice(1); go(VIEWS.includes(h0)?h0:'decks');
   if(SYNC.on){ if(SYNC.at!==db.updatedAt) pushState(); else setSync('saved'); setTimeout(checkLostStars,2500); } })();
 /* one-time check (5 Dec 2026): stars lost when a stale device overwrote newer progress */
 async function checkLostStars(){
