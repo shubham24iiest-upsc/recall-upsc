@@ -680,12 +680,7 @@ function homeView(){
   <div class="panel">${heatmap()}</div>`;
 }
 function reviseView(){
-  const k=counts();
-  return `<div class="head"><div><div class="eyebrow">Focused revision</div><h1>Choose what to <em>revise.</em></h1><p>Run a quick mixed session, or pick a subject to choose its topics and how many questions to do.</p></div></div>
-  <div class="panel today" style="margin-bottom:8px"><div class="eyebrow">Mixed session · all subjects</div>
-    <div class="big">${k.due+k.newToday} <small>cards ready</small></div><p>${k.due} due · ${k.newToday} new · ${k.mature} mastered</p>
-    <button class="btn gold" onclick="startStudy()" ${k.due+k.newToday?'':'disabled'}>Start mixed session →</button></div>
-  <div class="section-title"><h2>Or revise one subject</h2></div>
+  return `<div class="head"><div><div class="eyebrow">Focused revision</div><h1>Choose what to <em>revise.</em></h1><p>Pick a subject to choose its topics and how many questions to do.</p></div></div>
   <div class="grid decks">${db.decks.map(deckTile).join('')}</div>`;
 }
 function decksView(){
